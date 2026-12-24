@@ -1,0 +1,20 @@
+Asset_ID,Asset_Type,Store_Location,Assigned_Role,Status,Last_Audit_Week,Condition_Grade,Notes
+AST-001,POS Terminal,Store 01 - Pune,IT Lead,Active,Week 2,Good,Verified during routine store walk
+AST-002,Handheld Scanner,Store 02 - Mumbai,Store Associate,Active,Week 3,Good,Verified during routine store walk
+AST-003,Store Laptop,Store 03 - Bengaluru,Shift Lead,Active,Week 4,Good,Verified during routine store walk
+AST-004,Loaner Tablet,Store 04 - Hyderabad,Unassigned,Assigned,Week 1,Good,Checked out to store role
+AST-005,Receipt Printer,Store 05 - Chennai,IT Lead,Retired,Week 2,Decommissioned,Decommissioned; do not re-assign
+AST-006,POS Terminal,Store 01 - Pune,IT Lead,Repair,Week 3,Fair,Hardware fault logged; awaiting bench check
+AST-007,Handheld Scanner,Store 02 - Mumbai,Store Associate,Active,Week 4,Good,Verified during routine store walk
+AST-008,Store Laptop,Store 03 - Bengaluru,Shift Lead,Assigned,Not specified,Good,Checked out to store role
+AST-009,Loaner Tablet,Store 04 - Hyderabad,Unassigned,Active,Week 2,Good,Verified during routine store walk
+AST-010,Receipt Printer,Store 05 - Chennai,Unassigned,Needs check,Not specified,Unknown,Ownership or return status unconfirmed
+AST-011,POS Terminal,Store 01 - Pune,IT Lead,Active,Week 4,Good,Verified during routine store walk
+AST-012,Handheld Scanner,Store 02 - Mumbai,Store Associate,Repair,Week 1,Fair,Hardware fault logged; awaiting bench check
+AST-013,Store Laptop,Store 03 - Bengaluru,Shift Lead,Active,Week 2,Good,Verified during routine store walk
+AST-014,Loaner Tablet,Store 04 - Hyderabad,Unassigned,Active,Week 3,Good,Verified during routine store walk
+AST-015,Receipt Printer,Store 05 - Chennai,IT Lead,Retired,Week 4,Decommissioned,Decommissioned; do not re-assign
+AST-016,POS Terminal,Store 01 - Pune,IT Lead,Assigned,Not specified,Good,Checked out to store role
+AST-017,Handheld Scanner,Store 02 - Mumbai,Store Associate,Active,Week 2,Good,Verified during routine store walk
+AST-018,Store Laptop,Store 03 - Bengaluru,Shift Lead,Repair,Week 3,Fair,Hardware fault logged; awaiting bench check
+AST-019,Loaner Tablet,Store 04 - Hyderabad,Unassigned,Active,Week 4,Good,Verified during routine store walk

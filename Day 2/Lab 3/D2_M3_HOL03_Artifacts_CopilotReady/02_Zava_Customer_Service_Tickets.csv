@@ -1,0 +1,91 @@
+Ticket_ID,Store_ID,Category,Order_Value_USD,Receipt_Provided,Status,Manager_Approval,Owner_Role,Notes
+CS-401,Pune,Pickup,45,Yes,Ready for pickup,Approved,Desk Associate,Verified order staged at desk
+CS-402,Mumbai,Return,160,Yes,Needs manager approval,Pending,Store Manager,Exceeds $150 refund threshold; Store Manager sign-off required
+CS-403,Bengaluru,Damaged Inspection,65,Yes,Completed,Approved,Inspection Lead,Closed within policy
+CS-404,Hyderabad,Exchange,35,Yes,Completed,Approved,Warranty Specialist,Closed within policy
+CS-405,Chennai,Warranty,150,Yes,Completed,Approved,Ops Coordinator,Closed within policy
+CS-406,Pune,Pickup,110,Yes,Ready for pickup,Approved,Desk Associate,Verified order staged at desk
+CS-407,Mumbai,Return,150,Yes,Completed,Approved,Store Manager,Closed within policy
+CS-408,Bengaluru,Damaged Inspection,210,Yes,Pending inspection,Pending,Inspection Lead,Physical damage inspection pending
+CS-409,Hyderabad,Exchange,65,Yes,Completed,Approved,Warranty Specialist,Closed within policy
+CS-410,Chennai,Warranty,Not specified,Not specified,Needs check,Pending,Ops Coordinator,Incomplete order value and receipt metadata
+CS-411,Pune,Pickup,140,Yes,Ready for pickup,Approved,Desk Associate,Verified order staged at desk
+CS-412,Mumbai,Return,280,No,Needs manager approval,Pending,Store Manager,Exceeds $150 and missing receipt; Store Manager sign-off required
+CS-413,Bengaluru,Damaged Inspection,150,Yes,Completed,Approved,Inspection Lead,Closed within policy
+CS-414,Hyderabad,Exchange,35,Yes,Completed,Approved,Warranty Specialist,Closed within policy
+CS-415,Chennai,Warranty,95,Yes,Completed,Approved,Ops Coordinator,Closed within policy
+CS-416,Pune,Pickup,45,Yes,Ready for pickup,Approved,Desk Associate,Verified order staged at desk
+CS-417,Mumbai,Return,150,Yes,Completed,Approved,Store Manager,Closed within policy
+CS-418,Bengaluru,Damaged Inspection,85,Yes,Pending inspection,Pending,Inspection Lead,Physical damage inspection pending
+CS-419,Hyderabad,Exchange,130,Yes,Completed,Approved,Warranty Specialist,Closed within policy
+CS-420,Chennai,Warranty,Not specified,Not specified,Needs check,Pending,Ops Coordinator,Incomplete order value and receipt metadata
+CS-421,Pune,Pickup,75,Yes,Ready for pickup,Approved,Desk Associate,Verified order staged at desk
+CS-422,Mumbai,Return,185,Yes,Needs manager approval,Pending,Store Manager,Exceeds $150 refund threshold; Store Manager sign-off required
+CS-423,Bengaluru,Damaged Inspection,95,Yes,Completed,Approved,Inspection Lead,Closed within policy
+CS-424,Hyderabad,Exchange,35,Yes,Completed,Approved,Warranty Specialist,Closed within policy
+CS-425,Chennai,Warranty,150,Yes,Completed,Approved,Ops Coordinator,Closed within policy
+CS-426,Pune,Pickup,140,Yes,Ready for pickup,Approved,Desk Associate,Verified order staged at desk
+CS-427,Mumbai,Return,240,No,Needs manager approval,Pending,Store Manager,Exceeds $150 and missing receipt; Store Manager sign-off required
+CS-428,Bengaluru,Damaged Inspection,85,Yes,Pending inspection,Pending,Inspection Lead,Physical damage inspection pending
+CS-429,Hyderabad,Exchange,65,Yes,Completed,Approved,Warranty Specialist,Closed within policy
+CS-430,Chennai,Warranty,Not specified,Not specified,Needs check,Pending,Ops Coordinator,Incomplete order value and receipt metadata
+CS-431,Pune,Pickup,75,Yes,Ready for pickup,Approved,Desk Associate,Verified order staged at desk
+CS-432,Mumbai,Return,185,Yes,Needs manager approval,Pending,Store Manager,Exceeds $150 refund threshold; Store Manager sign-off required
+CS-433,Bengaluru,Damaged Inspection,65,Yes,Completed,Approved,Inspection Lead,Closed within policy
+CS-434,Hyderabad,Exchange,65,Yes,Completed,Approved,Warranty Specialist,Closed within policy
+CS-435,Chennai,Warranty,65,Yes,Completed,Approved,Ops Coordinator,Closed within policy
+CS-436,Pune,Pickup,110,Yes,Ready for pickup,Approved,Desk Associate,Verified order staged at desk
+CS-437,Mumbai,Return,35,Yes,Completed,Approved,Store Manager,Closed within policy
+CS-438,Bengaluru,Damaged Inspection,120,Yes,Pending inspection,Pending,Inspection Lead,Physical damage inspection pending
+CS-439,Hyderabad,Exchange,150,Yes,Completed,Approved,Warranty Specialist,Closed within policy
+CS-440,Chennai,Warranty,Not specified,Not specified,Needs check,Pending,Ops Coordinator,Incomplete order value and receipt metadata
+CS-441,Pune,Pickup,110,Yes,Ready for pickup,Approved,Desk Associate,Verified order staged at desk
+CS-442,Mumbai,Return,195,No,Needs manager approval,Pending,Store Manager,Exceeds $150 and missing receipt; Store Manager sign-off required
+CS-443,Bengaluru,Damaged Inspection,35,Yes,Completed,Approved,Inspection Lead,Closed within policy
+CS-444,Hyderabad,Exchange,95,Yes,Completed,Approved,Warranty Specialist,Closed within policy
+CS-445,Chennai,Warranty,95,Yes,Completed,Approved,Ops Coordinator,Closed within policy
+CS-446,Pune,Pickup,75,Yes,Ready for pickup,Approved,Desk Associate,Verified order staged at desk
+CS-447,Mumbai,Return,95,Yes,Completed,Approved,Store Manager,Closed within policy
+CS-448,Bengaluru,Damaged Inspection,85,Yes,Pending inspection,Pending,Inspection Lead,Physical damage inspection pending
+CS-449,Hyderabad,Exchange,130,Yes,Completed,Approved,Warranty Specialist,Closed within policy
+CS-450,Chennai,Warranty,Not specified,Not specified,Needs check,Pending,Ops Coordinator,Incomplete order value and receipt metadata
+CS-451,Pune,Pickup,75,Yes,Ready for pickup,Approved,Desk Associate,Verified order staged at desk
+CS-452,Mumbai,Return,185,Yes,Needs manager approval,Pending,Store Manager,Exceeds $150 refund threshold; Store Manager sign-off required
+CS-453,Bengaluru,Damaged Inspection,150,Yes,Completed,Approved,Inspection Lead,Closed within policy
+CS-454,Hyderabad,Exchange,65,Yes,Completed,Approved,Warranty Specialist,Closed within policy
+CS-455,Chennai,Warranty,35,Yes,Completed,Approved,Ops Coordinator,Closed within policy
+CS-456,Pune,Pickup,75,Yes,Ready for pickup,Approved,Desk Associate,Verified order staged at desk
+CS-457,Mumbai,Return,280,No,Needs manager approval,Pending,Store Manager,Exceeds $150 and missing receipt; Store Manager sign-off required
+CS-458,Bengaluru,Damaged Inspection,85,Yes,Pending inspection,Pending,Inspection Lead,Physical damage inspection pending
+CS-459,Hyderabad,Exchange,65,Yes,Completed,Approved,Warranty Specialist,Closed within policy
+CS-460,Chennai,Warranty,Not specified,Not specified,Needs check,Pending,Ops Coordinator,Incomplete order value and receipt metadata
+CS-461,Pune,Pickup,140,Yes,Ready for pickup,Approved,Desk Associate,Verified order staged at desk
+CS-462,Mumbai,Return,160,Yes,Needs manager approval,Pending,Store Manager,Exceeds $150 refund threshold; Store Manager sign-off required
+CS-463,Bengaluru,Damaged Inspection,95,Yes,Completed,Approved,Inspection Lead,Closed within policy
+CS-464,Hyderabad,Exchange,150,Yes,Completed,Approved,Warranty Specialist,Closed within policy
+CS-465,Chennai,Warranty,65,Yes,Completed,Approved,Ops Coordinator,Closed within policy
+CS-466,Pune,Pickup,75,Yes,Ready for pickup,Approved,Desk Associate,Verified order staged at desk
+CS-467,Mumbai,Return,35,Yes,Completed,Approved,Store Manager,Closed within policy
+CS-468,Bengaluru,Damaged Inspection,210,Yes,Pending inspection,Pending,Inspection Lead,Physical damage inspection pending
+CS-469,Hyderabad,Exchange,35,Yes,Completed,Approved,Warranty Specialist,Closed within policy
+CS-470,Chennai,Warranty,Not specified,Not specified,Needs check,Pending,Ops Coordinator,Incomplete order value and receipt metadata
+CS-471,Pune,Pickup,45,Yes,Ready for pickup,Approved,Desk Associate,Verified order staged at desk
+CS-472,Mumbai,Return,240,No,Needs manager approval,Pending,Store Manager,Exceeds $150 and missing receipt; Store Manager sign-off required
+CS-473,Bengaluru,Damaged Inspection,65,Yes,Completed,Approved,Inspection Lead,Closed within policy
+CS-474,Hyderabad,Exchange,65,Yes,Completed,Approved,Warranty Specialist,Closed within policy
+CS-475,Chennai,Warranty,95,Yes,Completed,Approved,Ops Coordinator,Closed within policy
+CS-476,Pune,Pickup,75,Yes,Ready for pickup,Approved,Desk Associate,Verified order staged at desk
+CS-477,Mumbai,Return,35,Yes,Completed,Approved,Store Manager,Closed within policy
+CS-478,Bengaluru,Damaged Inspection,85,Yes,Pending inspection,Pending,Inspection Lead,Physical damage inspection pending
+CS-479,Hyderabad,Exchange,95,Yes,Completed,Approved,Warranty Specialist,Closed within policy
+CS-480,Chennai,Warranty,Not specified,Not specified,Needs check,Pending,Ops Coordinator,Incomplete order value and receipt metadata
+CS-481,Pune,Pickup,45,Yes,Ready for pickup,Approved,Desk Associate,Verified order staged at desk
+CS-482,Mumbai,Return,160,Yes,Needs manager approval,Pending,Store Manager,Exceeds $150 refund threshold; Store Manager sign-off required
+CS-483,Bengaluru,Damaged Inspection,95,Yes,Completed,Approved,Inspection Lead,Closed within policy
+CS-484,Hyderabad,Exchange,65,Yes,Completed,Approved,Warranty Specialist,Closed within policy
+CS-485,Chennai,Warranty,150,Yes,Completed,Approved,Ops Coordinator,Closed within policy
+CS-486,Pune,Pickup,75,Yes,Ready for pickup,Approved,Desk Associate,Verified order staged at desk
+CS-487,Mumbai,Return,280,No,Needs manager approval,Pending,Store Manager,Exceeds $150 and missing receipt; Store Manager sign-off required
+CS-488,Bengaluru,Damaged Inspection,85,Yes,Pending inspection,Pending,Inspection Lead,Physical damage inspection pending
+CS-489,Hyderabad,Exchange,130,Yes,Completed,Approved,Warranty Specialist,Closed within policy
+CS-490,Chennai,Warranty,Not specified,Not specified,Needs check,Pending,Ops Coordinator,Incomplete order value and receipt metadata

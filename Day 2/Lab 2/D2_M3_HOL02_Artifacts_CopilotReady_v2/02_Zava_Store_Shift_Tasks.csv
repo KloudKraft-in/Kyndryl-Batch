@@ -1,0 +1,91 @@
+Task_ID,Store_ID,Shift,Category,Owner_Role,Priority,Status,Manager_SignOff,Blocker_Or_Note
+STR-301,Pune,Morning,Opening,Shift Lead,Medium,Completed,Yes,Completed within shift window
+STR-302,Mumbai,Evening,Safety,Store Manager,Low,Completed,Yes,Completed within shift window
+STR-303,Bengaluru,Morning,Inventory,IT Helper,Medium,Completed,Yes,Completed within shift window
+STR-304,Hyderabad,Evening,Staffing,Inventory Associate,Medium,Pending,No,Shift-swap request awaiting Manager_SignOff
+STR-305,Chennai,Morning,Maintenance,Safety Coordinator,Medium,Pending,Pending,Awaiting handoff confirmation
+STR-306,Pune,Evening,Closing,Shift Lead,Low,Completed,Yes,Completed within shift window
+STR-307,Mumbai,Morning,Opening,Store Manager,Medium,Completed,Yes,Completed within shift window
+STR-308,Bengaluru,Evening,Safety,IT Helper,Low,Completed,Yes,Completed within shift window
+STR-309,Hyderabad,Morning,Inventory,Inventory Associate,Medium,Completed,Yes,Completed within shift window
+STR-310,Chennai,Evening,Staffing,Safety Coordinator,High,Needs check,Pending,Not specified
+STR-311,Pune,Morning,Maintenance,Shift Lead,Medium,Completed,Yes,Completed within shift window
+STR-312,Mumbai,Evening,Closing,Store Manager,Low,Completed,Yes,Completed within shift window
+STR-313,Bengaluru,Morning,Opening,IT Helper,Medium,Completed,Yes,Completed within shift window
+STR-314,Hyderabad,Evening,Safety,Inventory Associate,Low,Completed,Yes,Completed within shift window
+STR-315,Chennai,Morning,Inventory,Safety Coordinator,Medium,Pending,Pending,Awaiting handoff confirmation
+STR-316,Pune,Evening,Staffing,Shift Lead,Medium,Pending,No,Shift-swap request awaiting Manager_SignOff
+STR-317,Mumbai,Morning,Maintenance,Store Manager,Medium,Completed,Yes,Completed within shift window
+STR-318,Bengaluru,Evening,Closing,IT Helper,Low,Completed,Yes,Completed within shift window
+STR-319,Hyderabad,Morning,Opening,Inventory Associate,Medium,Completed,Yes,Completed within shift window
+STR-320,Chennai,Evening,Safety,Safety Coordinator,High,Needs check,Pending,Not specified
+STR-321,Pune,Morning,Inventory,Shift Lead,Medium,Completed,Yes,Completed within shift window
+STR-322,Mumbai,Evening,Staffing,Store Manager,Medium,Pending,No,Shift-swap request awaiting Manager_SignOff
+STR-323,Bengaluru,Morning,Maintenance,IT Helper,Medium,Completed,Yes,Completed within shift window
+STR-324,Hyderabad,Evening,Closing,Inventory Associate,Low,Completed,Yes,Completed within shift window
+STR-325,Chennai,Morning,Opening,Safety Coordinator,Medium,Pending,Pending,Awaiting handoff confirmation
+STR-326,Pune,Evening,Safety,Shift Lead,Low,Completed,Yes,Completed within shift window
+STR-327,Mumbai,Morning,Inventory,Store Manager,Medium,Completed,Yes,Completed within shift window
+STR-328,Bengaluru,Evening,Staffing,IT Helper,Medium,Pending,No,Shift-swap request awaiting Manager_SignOff
+STR-329,Hyderabad,Morning,Maintenance,Inventory Associate,Medium,Completed,Yes,Completed within shift window
+STR-330,Chennai,Evening,Closing,Safety Coordinator,High,Needs check,Pending,Not specified
+STR-331,Pune,Morning,Opening,Shift Lead,Medium,Completed,Yes,Completed within shift window
+STR-332,Mumbai,Evening,Safety,Store Manager,Low,Completed,Yes,Completed within shift window
+STR-333,Bengaluru,Morning,Inventory,IT Helper,Medium,Completed,Yes,Completed within shift window
+STR-334,Hyderabad,Evening,Staffing,Inventory Associate,Medium,Pending,No,Shift-swap request awaiting Manager_SignOff
+STR-335,Chennai,Morning,Maintenance,Safety Coordinator,Medium,Pending,Pending,Awaiting handoff confirmation
+STR-336,Pune,Evening,Closing,Shift Lead,Low,Completed,Yes,Completed within shift window
+STR-337,Mumbai,Morning,Opening,Store Manager,Medium,Completed,Yes,Completed within shift window
+STR-338,Bengaluru,Evening,Safety,IT Helper,Low,Completed,Yes,Completed within shift window
+STR-339,Hyderabad,Morning,Inventory,Inventory Associate,Medium,Completed,Yes,Completed within shift window
+STR-340,Chennai,Evening,Staffing,Safety Coordinator,High,Needs check,Pending,Not specified
+STR-341,Pune,Morning,Maintenance,Shift Lead,Medium,Completed,Yes,Completed within shift window
+STR-342,Mumbai,Evening,Closing,Store Manager,Low,Completed,Yes,Completed within shift window
+STR-343,Bengaluru,Morning,Opening,IT Helper,Medium,Completed,Yes,Completed within shift window
+STR-344,Hyderabad,Evening,Safety,Inventory Associate,Low,Completed,Yes,Completed within shift window
+STR-345,Chennai,Morning,Inventory,Safety Coordinator,Medium,Pending,Pending,Awaiting handoff confirmation
+STR-346,Pune,Evening,Staffing,Shift Lead,Medium,Pending,No,Shift-swap request awaiting Manager_SignOff
+STR-347,Mumbai,Morning,Maintenance,Store Manager,Medium,Completed,Yes,Completed within shift window
+STR-348,Bengaluru,Evening,Closing,IT Helper,Low,Completed,Yes,Completed within shift window
+STR-349,Hyderabad,Morning,Opening,Inventory Associate,Medium,Completed,Yes,Completed within shift window
+STR-350,Chennai,Evening,Safety,Safety Coordinator,High,Needs check,Pending,Not specified
+STR-351,Pune,Morning,Inventory,Shift Lead,Medium,Completed,Yes,Completed within shift window
+STR-352,Mumbai,Evening,Staffing,Store Manager,Medium,Pending,No,Shift-swap request awaiting Manager_SignOff
+STR-353,Bengaluru,Morning,Maintenance,IT Helper,Medium,Completed,Yes,Completed within shift window
+STR-354,Hyderabad,Evening,Closing,Inventory Associate,Low,Completed,Yes,Completed within shift window
+STR-355,Chennai,Morning,Opening,Safety Coordinator,Medium,Pending,Pending,Awaiting handoff confirmation
+STR-356,Pune,Evening,Safety,Shift Lead,Low,Completed,Yes,Completed within shift window
+STR-357,Mumbai,Morning,Inventory,Store Manager,Medium,Completed,Yes,Completed within shift window
+STR-358,Bengaluru,Evening,Staffing,IT Helper,Medium,Pending,No,Shift-swap request awaiting Manager_SignOff
+STR-359,Hyderabad,Morning,Maintenance,Inventory Associate,Medium,Completed,Yes,Completed within shift window
+STR-360,Chennai,Evening,Closing,Safety Coordinator,High,Needs check,Pending,Not specified
+STR-361,Pune,Morning,Opening,Shift Lead,Medium,Completed,Yes,Completed within shift window
+STR-362,Mumbai,Evening,Safety,Store Manager,Low,Completed,Yes,Completed within shift window
+STR-363,Bengaluru,Morning,Inventory,IT Helper,Medium,Completed,Yes,Completed within shift window
+STR-364,Hyderabad,Evening,Staffing,Inventory Associate,Medium,Pending,No,Shift-swap request awaiting Manager_SignOff
+STR-365,Chennai,Morning,Maintenance,Safety Coordinator,Medium,Pending,Pending,Awaiting handoff confirmation
+STR-366,Pune,Evening,Closing,Shift Lead,Low,Completed,Yes,Completed within shift window
+STR-367,Mumbai,Morning,Opening,Store Manager,Medium,Completed,Yes,Completed within shift window
+STR-368,Bengaluru,Evening,Safety,IT Helper,Low,Completed,Yes,Completed within shift window
+STR-369,Hyderabad,Morning,Inventory,Inventory Associate,Medium,Completed,Yes,Completed within shift window
+STR-370,Chennai,Evening,Staffing,Safety Coordinator,High,Needs check,Pending,Not specified
+STR-371,Pune,Morning,Maintenance,Shift Lead,Medium,Completed,Yes,Completed within shift window
+STR-372,Mumbai,Evening,Closing,Store Manager,Low,Completed,Yes,Completed within shift window
+STR-373,Bengaluru,Morning,Opening,IT Helper,Medium,Completed,Yes,Completed within shift window
+STR-374,Hyderabad,Evening,Safety,Inventory Associate,Low,Completed,Yes,Completed within shift window
+STR-375,Chennai,Morning,Inventory,Safety Coordinator,Medium,Pending,Pending,Awaiting handoff confirmation
+STR-376,Pune,Evening,Staffing,Shift Lead,Medium,Pending,No,Shift-swap request awaiting Manager_SignOff
+STR-377,Mumbai,Morning,Maintenance,Store Manager,Medium,Completed,Yes,Completed within shift window
+STR-378,Bengaluru,Evening,Closing,IT Helper,Low,Completed,Yes,Completed within shift window
+STR-379,Hyderabad,Morning,Opening,Inventory Associate,Medium,Completed,Yes,Completed within shift window
+STR-380,Chennai,Evening,Safety,Safety Coordinator,High,Needs check,Pending,Not specified
+STR-381,Pune,Morning,Inventory,Shift Lead,Medium,Completed,Yes,Completed within shift window
+STR-382,Mumbai,Evening,Staffing,Store Manager,Medium,Pending,No,Shift-swap request awaiting Manager_SignOff
+STR-383,Bengaluru,Morning,Maintenance,IT Helper,Medium,Completed,Yes,Completed within shift window
+STR-384,Hyderabad,Evening,Closing,Inventory Associate,Low,Completed,Yes,Completed within shift window
+STR-385,Chennai,Morning,Opening,Safety Coordinator,Medium,Pending,Pending,Awaiting handoff confirmation
+STR-386,Pune,Evening,Safety,Shift Lead,Low,Completed,Yes,Completed within shift window
+STR-387,Mumbai,Morning,Inventory,Store Manager,Medium,Completed,Yes,Completed within shift window
+STR-388,Bengaluru,Evening,Staffing,IT Helper,Medium,Pending,No,Shift-swap request awaiting Manager_SignOff
+STR-389,Hyderabad,Morning,Maintenance,Inventory Associate,Medium,Completed,Yes,Completed within shift window
+STR-390,Chennai,Evening,Closing,Safety Coordinator,High,Needs check,Pending,Not specified

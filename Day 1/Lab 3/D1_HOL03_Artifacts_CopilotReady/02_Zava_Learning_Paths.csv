@@ -1,0 +1,91 @@
+Module_ID,Role_Track,Course_Title,Format,Duration_Mins,Prerequisite,Status_Note
+LRN-001,Store Associate,POS Checkout Essentials,Video + Quiz,25,None,Approved
+LRN-002,Store Associate,Store Floor Safety Walk,Checklist,15,None,Approved
+LRN-003,Shift Lead,Daily Inventory Reconciliation,Interactive Lab,40,LRN-001,Draft
+LRN-004,Customer Service Desk,Returns & Refund Policy Basics,Guide,20,LRN-001,Needs review
+LRN-005,Store IT Support,Handheld Scanner Reset Guide,Quick Card,Not specified,None,Approved
+LRN-006,Store Associate,Shift Opening Runbook,Video + Quiz,25,None,Draft
+LRN-007,Store Associate,Escalation Handoff Standards,Checklist,15,None,Approved
+LRN-008,Shift Lead,Endcap Display Audit,Interactive Lab,40,LRN-001,Draft
+LRN-009,Customer Service Desk,Receipt Audit Walkthrough,Guide,20,LRN-001,Needs review
+LRN-010,Store IT Support,POS Checkout Essentials,Quick Card,Not specified,LRN-001,Needs review
+LRN-011,Store Associate,Store Floor Safety Walk,Video + Quiz,25,None,Approved
+LRN-012,Store Associate,Daily Inventory Reconciliation,Checklist,15,None,Draft
+LRN-013,Shift Lead,Returns & Refund Policy Basics,Interactive Lab,40,LRN-001,Draft
+LRN-014,Customer Service Desk,Handheld Scanner Reset Guide,Guide,20,LRN-001,Needs review
+LRN-015,Store IT Support,Shift Opening Runbook,Quick Card,Not specified,None,Approved
+LRN-016,Store Associate,Escalation Handoff Standards,Video + Quiz,25,None,Approved
+LRN-017,Store Associate,Endcap Display Audit,Checklist,15,None,Approved
+LRN-018,Shift Lead,Receipt Audit Walkthrough,Interactive Lab,40,LRN-001,Draft
+LRN-019,Customer Service Desk,POS Checkout Essentials,Guide,20,LRN-001,Needs review
+LRN-020,Store IT Support,Store Floor Safety Walk,Quick Card,Not specified,LRN-001,Needs review
+LRN-021,Store Associate,Daily Inventory Reconciliation,Video + Quiz,25,None,Approved
+LRN-022,Store Associate,Returns & Refund Policy Basics,Checklist,15,None,Approved
+LRN-023,Shift Lead,Handheld Scanner Reset Guide,Interactive Lab,40,LRN-001,Draft
+LRN-024,Customer Service Desk,Shift Opening Runbook,Guide,20,LRN-001,Draft
+LRN-025,Store IT Support,Escalation Handoff Standards,Quick Card,Not specified,None,Approved
+LRN-026,Store Associate,Endcap Display Audit,Video + Quiz,25,None,Approved
+LRN-027,Store Associate,Receipt Audit Walkthrough,Checklist,15,None,Approved
+LRN-028,Shift Lead,POS Checkout Essentials,Interactive Lab,40,LRN-001,Draft
+LRN-029,Customer Service Desk,Store Floor Safety Walk,Guide,20,LRN-001,Needs review
+LRN-030,Store IT Support,Daily Inventory Reconciliation,Quick Card,Not specified,LRN-001,Needs review
+LRN-031,Store Associate,Returns & Refund Policy Basics,Video + Quiz,25,None,Approved
+LRN-032,Store Associate,Handheld Scanner Reset Guide,Checklist,15,None,Approved
+LRN-033,Shift Lead,Shift Opening Runbook,Interactive Lab,40,LRN-001,Draft
+LRN-034,Customer Service Desk,Escalation Handoff Standards,Guide,20,LRN-001,Needs review
+LRN-035,Store IT Support,Endcap Display Audit,Quick Card,Not specified,None,Approved
+LRN-036,Store Associate,Receipt Audit Walkthrough,Video + Quiz,25,None,Draft
+LRN-037,Store Associate,POS Checkout Essentials,Checklist,15,None,Approved
+LRN-038,Shift Lead,Store Floor Safety Walk,Interactive Lab,40,LRN-001,Draft
+LRN-039,Customer Service Desk,Daily Inventory Reconciliation,Guide,20,LRN-001,Needs review
+LRN-040,Store IT Support,Returns & Refund Policy Basics,Quick Card,Not specified,LRN-001,Needs review
+LRN-041,Store Associate,Handheld Scanner Reset Guide,Video + Quiz,25,None,Approved
+LRN-042,Store Associate,Shift Opening Runbook,Checklist,15,None,Draft
+LRN-043,Shift Lead,Escalation Handoff Standards,Interactive Lab,40,LRN-001,Draft
+LRN-044,Customer Service Desk,Endcap Display Audit,Guide,20,LRN-001,Needs review
+LRN-045,Store IT Support,Receipt Audit Walkthrough,Quick Card,Not specified,None,Approved
+LRN-046,Store Associate,POS Checkout Essentials,Video + Quiz,25,None,Approved
+LRN-047,Store Associate,Store Floor Safety Walk,Checklist,15,None,Approved
+LRN-048,Shift Lead,Daily Inventory Reconciliation,Interactive Lab,40,LRN-001,Draft
+LRN-049,Customer Service Desk,Returns & Refund Policy Basics,Guide,20,LRN-001,Needs review
+LRN-050,Store IT Support,Handheld Scanner Reset Guide,Quick Card,Not specified,LRN-001,Needs review
+LRN-051,Store Associate,Shift Opening Runbook,Video + Quiz,25,None,Approved
+LRN-052,Store Associate,Escalation Handoff Standards,Checklist,15,None,Approved
+LRN-053,Shift Lead,Endcap Display Audit,Interactive Lab,40,LRN-001,Draft
+LRN-054,Customer Service Desk,Receipt Audit Walkthrough,Guide,20,LRN-001,Draft
+LRN-055,Store IT Support,POS Checkout Essentials,Quick Card,Not specified,None,Approved
+LRN-056,Store Associate,Store Floor Safety Walk,Video + Quiz,25,None,Approved
+LRN-057,Store Associate,Daily Inventory Reconciliation,Checklist,15,None,Approved
+LRN-058,Shift Lead,Returns & Refund Policy Basics,Interactive Lab,40,LRN-001,Draft
+LRN-059,Customer Service Desk,Handheld Scanner Reset Guide,Guide,20,LRN-001,Needs review
+LRN-060,Store IT Support,Shift Opening Runbook,Quick Card,Not specified,LRN-001,Needs review
+LRN-061,Store Associate,Escalation Handoff Standards,Video + Quiz,25,None,Approved
+LRN-062,Store Associate,Endcap Display Audit,Checklist,15,None,Approved
+LRN-063,Shift Lead,Receipt Audit Walkthrough,Interactive Lab,40,LRN-001,Draft
+LRN-064,Customer Service Desk,POS Checkout Essentials,Guide,20,LRN-001,Needs review
+LRN-065,Store IT Support,Store Floor Safety Walk,Quick Card,Not specified,None,Approved
+LRN-066,Store Associate,Daily Inventory Reconciliation,Video + Quiz,25,None,Draft
+LRN-067,Store Associate,Returns & Refund Policy Basics,Checklist,15,None,Approved
+LRN-068,Shift Lead,Handheld Scanner Reset Guide,Interactive Lab,40,LRN-001,Draft
+LRN-069,Customer Service Desk,Shift Opening Runbook,Guide,20,LRN-001,Needs review
+LRN-070,Store IT Support,Escalation Handoff Standards,Quick Card,Not specified,LRN-001,Needs review
+LRN-071,Store Associate,Endcap Display Audit,Video + Quiz,25,None,Approved
+LRN-072,Store Associate,Receipt Audit Walkthrough,Checklist,15,None,Draft
+LRN-073,Shift Lead,POS Checkout Essentials,Interactive Lab,40,LRN-001,Draft
+LRN-074,Customer Service Desk,Store Floor Safety Walk,Guide,20,LRN-001,Needs review
+LRN-075,Store IT Support,Daily Inventory Reconciliation,Quick Card,Not specified,None,Approved
+LRN-076,Store Associate,Returns & Refund Policy Basics,Video + Quiz,25,None,Approved
+LRN-077,Store Associate,Handheld Scanner Reset Guide,Checklist,15,None,Approved
+LRN-078,Shift Lead,Shift Opening Runbook,Interactive Lab,40,LRN-001,Draft
+LRN-079,Customer Service Desk,Escalation Handoff Standards,Guide,20,LRN-001,Needs review
+LRN-080,Store IT Support,Endcap Display Audit,Quick Card,Not specified,LRN-001,Needs review
+LRN-081,Store Associate,Receipt Audit Walkthrough,Video + Quiz,25,None,Approved
+LRN-082,Store Associate,POS Checkout Essentials,Checklist,15,None,Approved
+LRN-083,Shift Lead,Store Floor Safety Walk,Interactive Lab,40,LRN-001,Draft
+LRN-084,Customer Service Desk,Daily Inventory Reconciliation,Guide,20,LRN-001,Draft
+LRN-085,Store IT Support,Returns & Refund Policy Basics,Quick Card,Not specified,None,Approved
+LRN-086,Store Associate,Handheld Scanner Reset Guide,Video + Quiz,25,None,Approved
+LRN-087,Store Associate,Shift Opening Runbook,Checklist,15,None,Approved
+LRN-088,Shift Lead,Escalation Handoff Standards,Interactive Lab,40,LRN-001,Draft
+LRN-089,Customer Service Desk,Endcap Display Audit,Guide,20,LRN-001,Needs review
+LRN-090,Store IT Support,Receipt Audit Walkthrough,Quick Card,Not specified,LRN-001,Needs review

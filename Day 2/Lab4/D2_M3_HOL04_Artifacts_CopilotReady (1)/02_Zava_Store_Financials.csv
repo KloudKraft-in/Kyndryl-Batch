@@ -1,0 +1,91 @@
+Record_ID,Store_ID,Category,Monthly_Budget_USD,Actual_Spend_USD,Variance_USD,Variance_Pct,Status,CFO_SignOff,Owner_Role,Notes
+FIN-501,Pune,Utilities,5000,4850,-150,-3.00%,Closed,Not required,Finance Analyst,Reconciled and closed within policy
+FIN-502,Mumbai,Store Payroll,8000,8400,400,5.00%,Closed,Not required,Store Accountant,Reconciled and closed within policy
+FIN-503,Bengaluru,Maintenance,15000,15300,300,2.00%,Closed,Not required,AP Specialist,Reconciled and closed within policy
+FIN-504,Hyderabad,Packaging,4000,4560,560,14.00%,Over budget - Needs review,Not required,Regional Controller,Exceeds 10% variance threshold; review required
+FIN-505,Chennai,Local Marketing,5000,5000,0,0.00%,Closed,Not required,CFO Office,Reconciled and closed within policy
+FIN-506,Pune,Logistics,5000,5250,250,5.00%,Closed,Not required,Finance Analyst,Reconciled and closed within policy
+FIN-507,Mumbai,IT & POS Support,12000,11640,-360,-3.00%,Closed,Not required,Store Accountant,Reconciled and closed within policy
+FIN-508,Bengaluru,Security,15000,17100,2100,14.00%,Over budget - Needs review,Pending,AP Specialist,Exceeds 10% variance threshold; review required
+FIN-509,Hyderabad,Utilities,4000,5000,1000,25.00%,Over budget - Needs review,Pending,Regional Controller,"Material overage (>20% or >$2,000 USD); written CFO sign-off required"
+FIN-510,Chennai,Store Payroll,4000,Not specified,Not specified,Not specified,Pending close,Pending,CFO Office,Unposted vendor invoice; actual spend not yet received
+FIN-511,Pune,Maintenance,6000,6000,0,0.00%,Closed,Not required,Finance Analyst,Reconciled and closed within policy
+FIN-512,Mumbai,Packaging,12000,13680,1680,14.00%,Over budget - Needs review,Not required,Store Accountant,Exceeds 10% variance threshold; review required
+FIN-513,Bengaluru,Local Marketing,4000,4000,0,0.00%,Closed,Not required,AP Specialist,Reconciled and closed within policy
+FIN-514,Hyderabad,Logistics,8000,7760,-240,-3.00%,Closed,Not required,Regional Controller,Reconciled and closed within policy
+FIN-515,Chennai,IT & POS Support,5000,5100,100,2.00%,Closed,Not required,CFO Office,Reconciled and closed within policy
+FIN-516,Pune,Security,8000,9120,1120,14.00%,Over budget - Needs review,Not required,Finance Analyst,Exceeds 10% variance threshold; review required
+FIN-517,Mumbai,Utilities,10000,10000,0,0.00%,Closed,Not required,Store Accountant,Reconciled and closed within policy
+FIN-518,Bengaluru,Store Payroll,10000,12500,2500,25.00%,Over budget - Needs review,Pending,AP Specialist,"Material overage (>20% or >$2,000 USD); written CFO sign-off required"
+FIN-519,Hyderabad,Maintenance,5000,5000,0,0.00%,Closed,Not required,Regional Controller,Reconciled and closed within policy
+FIN-520,Chennai,Packaging,10000,Not specified,Not specified,Not specified,Pending close,Pending,CFO Office,Unposted vendor invoice; actual spend not yet received
+FIN-521,Pune,Local Marketing,15000,15750,750,5.00%,Closed,Not required,Finance Analyst,Reconciled and closed within policy
+FIN-522,Mumbai,Logistics,8000,8000,0,0.00%,Closed,Not required,Store Accountant,Reconciled and closed within policy
+FIN-523,Bengaluru,IT & POS Support,4000,3880,-120,-3.00%,Closed,Not required,AP Specialist,Reconciled and closed within policy
+FIN-524,Hyderabad,Security,6000,6840,840,14.00%,Over budget - Needs review,Not required,Regional Controller,Exceeds 10% variance threshold; review required
+FIN-525,Chennai,Utilities,10000,10000,0,0.00%,Closed,Not required,CFO Office,Reconciled and closed within policy
+FIN-526,Pune,Store Payroll,10000,10200,200,2.00%,Closed,Not required,Finance Analyst,Reconciled and closed within policy
+FIN-527,Mumbai,Maintenance,12000,15000,3000,25.00%,Over budget - Needs review,Pending,Store Accountant,"Material overage (>20% or >$2,000 USD); written CFO sign-off required"
+FIN-528,Bengaluru,Packaging,8000,9120,1120,14.00%,Over budget - Needs review,Not required,AP Specialist,Exceeds 10% variance threshold; review required
+FIN-529,Hyderabad,Local Marketing,15000,14100,-900,-6.00%,Closed,Not required,Regional Controller,Reconciled and closed within policy
+FIN-530,Chennai,Logistics,6000,Not specified,Not specified,Not specified,Pending close,Pending,CFO Office,Unposted vendor invoice; actual spend not yet received
+FIN-531,Pune,IT & POS Support,10000,9700,-300,-3.00%,Closed,Not required,Finance Analyst,Reconciled and closed within policy
+FIN-532,Mumbai,Security,6000,6840,840,14.00%,Over budget - Needs review,Not required,Store Accountant,Exceeds 10% variance threshold; review required
+FIN-533,Bengaluru,Utilities,5000,5000,0,0.00%,Closed,Not required,AP Specialist,Reconciled and closed within policy
+FIN-534,Hyderabad,Store Payroll,15000,15300,300,2.00%,Closed,Not required,Regional Controller,Reconciled and closed within policy
+FIN-535,Chennai,Maintenance,4000,3760,-240,-6.00%,Closed,Not required,CFO Office,Reconciled and closed within policy
+FIN-536,Pune,Packaging,4000,5000,1000,25.00%,Over budget - Needs review,Pending,Finance Analyst,"Material overage (>20% or >$2,000 USD); written CFO sign-off required"
+FIN-537,Mumbai,Local Marketing,12000,12000,0,0.00%,Closed,Not required,Store Accountant,Reconciled and closed within policy
+FIN-538,Bengaluru,Logistics,8000,7520,-480,-6.00%,Closed,Not required,AP Specialist,Reconciled and closed within policy
+FIN-539,Hyderabad,IT & POS Support,8000,8000,0,0.00%,Closed,Not required,Regional Controller,Reconciled and closed within policy
+FIN-540,Chennai,Security,6000,Not specified,Not specified,Not specified,Pending close,Pending,CFO Office,Unposted vendor invoice; actual spend not yet received
+FIN-541,Pune,Utilities,5000,4850,-150,-3.00%,Closed,Not required,Finance Analyst,Reconciled and closed within policy
+FIN-542,Mumbai,Store Payroll,5000,5000,0,0.00%,Closed,Not required,Store Accountant,Reconciled and closed within policy
+FIN-543,Bengaluru,Maintenance,15000,14550,-450,-3.00%,Closed,Not required,AP Specialist,Reconciled and closed within policy
+FIN-544,Hyderabad,Packaging,6000,6840,840,14.00%,Over budget - Needs review,Not required,Regional Controller,Exceeds 10% variance threshold; review required
+FIN-545,Chennai,Local Marketing,8000,10000,2000,25.00%,Over budget - Needs review,Pending,CFO Office,"Material overage (>20% or >$2,000 USD); written CFO sign-off required"
+FIN-546,Pune,Logistics,4000,3760,-240,-6.00%,Closed,Not required,Finance Analyst,Reconciled and closed within policy
+FIN-547,Mumbai,IT & POS Support,5000,5250,250,5.00%,Closed,Not required,Store Accountant,Reconciled and closed within policy
+FIN-548,Bengaluru,Security,5000,5700,700,14.00%,Over budget - Needs review,Not required,AP Specialist,Exceeds 10% variance threshold; review required
+FIN-549,Hyderabad,Utilities,4000,3760,-240,-6.00%,Closed,Not required,Regional Controller,Reconciled and closed within policy
+FIN-550,Chennai,Store Payroll,5000,Not specified,Not specified,Not specified,Pending close,Pending,CFO Office,Unposted vendor invoice; actual spend not yet received
+FIN-551,Pune,Maintenance,15000,15300,300,2.00%,Closed,Not required,Finance Analyst,Reconciled and closed within policy
+FIN-552,Mumbai,Packaging,10000,11400,1400,14.00%,Over budget - Needs review,Not required,Store Accountant,Exceeds 10% variance threshold; review required
+FIN-553,Bengaluru,Local Marketing,5000,4700,-300,-6.00%,Closed,Not required,AP Specialist,Reconciled and closed within policy
+FIN-554,Hyderabad,Logistics,4000,5000,1000,25.00%,Over budget - Needs review,Pending,Regional Controller,"Material overage (>20% or >$2,000 USD); written CFO sign-off required"
+FIN-555,Chennai,IT & POS Support,6000,6120,120,2.00%,Closed,Not required,CFO Office,Reconciled and closed within policy
+FIN-556,Pune,Security,8000,9120,1120,14.00%,Over budget - Needs review,Not required,Finance Analyst,Exceeds 10% variance threshold; review required
+FIN-557,Mumbai,Utilities,4000,4080,80,2.00%,Closed,Not required,Store Accountant,Reconciled and closed within policy
+FIN-558,Bengaluru,Store Payroll,4000,4080,80,2.00%,Closed,Not required,AP Specialist,Reconciled and closed within policy
+FIN-559,Hyderabad,Maintenance,8000,8400,400,5.00%,Closed,Not required,Regional Controller,Reconciled and closed within policy
+FIN-560,Chennai,Packaging,10000,Not specified,Not specified,Not specified,Pending close,Pending,CFO Office,Unposted vendor invoice; actual spend not yet received
+FIN-561,Pune,Local Marketing,6000,6300,300,5.00%,Closed,Not required,Finance Analyst,Reconciled and closed within policy
+FIN-562,Mumbai,Logistics,12000,11640,-360,-3.00%,Closed,Not required,Store Accountant,Reconciled and closed within policy
+FIN-563,Bengaluru,IT & POS Support,4000,5000,1000,25.00%,Over budget - Needs review,Pending,AP Specialist,"Material overage (>20% or >$2,000 USD); written CFO sign-off required"
+FIN-564,Hyderabad,Security,8000,9120,1120,14.00%,Over budget - Needs review,Not required,Regional Controller,Exceeds 10% variance threshold; review required
+FIN-565,Chennai,Utilities,4000,3880,-120,-3.00%,Closed,Not required,CFO Office,Reconciled and closed within policy
+FIN-566,Pune,Store Payroll,4000,4200,200,5.00%,Closed,Not required,Finance Analyst,Reconciled and closed within policy
+FIN-567,Mumbai,Maintenance,8000,8400,400,5.00%,Closed,Not required,Store Accountant,Reconciled and closed within policy
+FIN-568,Bengaluru,Packaging,5000,5700,700,14.00%,Over budget - Needs review,Not required,AP Specialist,Exceeds 10% variance threshold; review required
+FIN-569,Hyderabad,Local Marketing,15000,15750,750,5.00%,Closed,Not required,Regional Controller,Reconciled and closed within policy
+FIN-570,Chennai,Logistics,12000,Not specified,Not specified,Not specified,Pending close,Pending,CFO Office,Unposted vendor invoice; actual spend not yet received
+FIN-571,Pune,IT & POS Support,4000,3760,-240,-6.00%,Closed,Not required,Finance Analyst,Reconciled and closed within policy
+FIN-572,Mumbai,Security,5000,6250,1250,25.00%,Over budget - Needs review,Pending,Store Accountant,"Material overage (>20% or >$2,000 USD); written CFO sign-off required"
+FIN-573,Bengaluru,Utilities,5000,5000,0,0.00%,Closed,Not required,AP Specialist,Reconciled and closed within policy
+FIN-574,Hyderabad,Store Payroll,12000,11640,-360,-3.00%,Closed,Not required,Regional Controller,Reconciled and closed within policy
+FIN-575,Chennai,Maintenance,15000,15000,0,0.00%,Closed,Not required,CFO Office,Reconciled and closed within policy
+FIN-576,Pune,Packaging,6000,6840,840,14.00%,Over budget - Needs review,Not required,Finance Analyst,Exceeds 10% variance threshold; review required
+FIN-577,Mumbai,Local Marketing,6000,5640,-360,-6.00%,Closed,Not required,Store Accountant,Reconciled and closed within policy
+FIN-578,Bengaluru,Logistics,8000,7760,-240,-3.00%,Closed,Not required,AP Specialist,Reconciled and closed within policy
+FIN-579,Hyderabad,IT & POS Support,15000,14100,-900,-6.00%,Closed,Not required,Regional Controller,Reconciled and closed within policy
+FIN-580,Chennai,Security,15000,Not specified,Not specified,Not specified,Pending close,Pending,CFO Office,Unposted vendor invoice; actual spend not yet received
+FIN-581,Pune,Utilities,6000,7500,1500,25.00%,Over budget - Needs review,Pending,Finance Analyst,"Material overage (>20% or >$2,000 USD); written CFO sign-off required"
+FIN-582,Mumbai,Store Payroll,15000,14550,-450,-3.00%,Closed,Not required,Store Accountant,Reconciled and closed within policy
+FIN-583,Bengaluru,Maintenance,5000,4700,-300,-6.00%,Closed,Not required,AP Specialist,Reconciled and closed within policy
+FIN-584,Hyderabad,Packaging,15000,17100,2100,14.00%,Over budget - Needs review,Pending,Regional Controller,Exceeds 10% variance threshold; review required
+FIN-585,Chennai,Local Marketing,4000,4080,80,2.00%,Closed,Not required,CFO Office,Reconciled and closed within policy
+FIN-586,Pune,Logistics,4000,4000,0,0.00%,Closed,Not required,Finance Analyst,Reconciled and closed within policy
+FIN-587,Mumbai,IT & POS Support,10000,10500,500,5.00%,Closed,Not required,Store Accountant,Reconciled and closed within policy
+FIN-588,Bengaluru,Security,12000,13680,1680,14.00%,Over budget - Needs review,Not required,AP Specialist,Exceeds 10% variance threshold; review required
+FIN-589,Hyderabad,Utilities,4000,3880,-120,-3.00%,Closed,Not required,Regional Controller,Reconciled and closed within policy
+FIN-590,Chennai,Store Payroll,6000,Not specified,Not specified,Not specified,Pending close,Pending,CFO Office,Unposted vendor invoice; actual spend not yet received

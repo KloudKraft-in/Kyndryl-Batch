@@ -1,0 +1,81 @@
+Milestone_ID,Workstream,Task_Name,Owner_Role,Dependency_Or_Blocker,Target_Week,Status_Note
+MS-001,IT,Verify POS & SSO readiness,IT Lead,Needs prior milestone completion,Week 2,Draft
+MS-002,Store Ops,Confirm shift opening checklist,Store Ops Manager,Awaiting legal/brand check,Week 3,Pending
+MS-003,Marketing,Review promo pricing copy,Marketing Lead,Vendor ETA unconfirmed,Week 4,At risk
+MS-004,Supply Chain,Check safety stock buffers,Supply Chain Analyst,Not specified,Not specified,Blocked
+MS-005,IT,Validate store Wi-Fi failover,IT Lead,Pending network sign-off,Week 1,In progress
+MS-006,Store Ops,Audit checkout lane signage,Store Ops Manager,Needs prior milestone completion,Week 2,Draft
+MS-007,Marketing,Approve email launch template,Marketing Lead,Awaiting legal/brand check,Week 3,Pending
+MS-008,Supply Chain,Confirm DC dispatch manifest,Supply Chain Analyst,Vendor ETA unconfirmed,Week 4,At risk
+MS-009,IT,Test barcode scanner sync,IT Lead,Not specified,Not specified,Blocked
+MS-010,Store Ops,Verify returns desk runbook,Store Ops Manager,Needs check - missing target week,Not specified,Needs check
+MS-011,Marketing,Verify window poster assets,Marketing Lead,Needs prior milestone completion,Week 2,Draft
+MS-012,Supply Chain,Audit receiving dock slots,Supply Chain Analyst,Awaiting legal/brand check,Week 3,Pending
+MS-013,IT,Confirm API webhook health,IT Lead,Vendor ETA unconfirmed,Week 4,At risk
+MS-014,Store Ops,Review manager escalation SOP,Store Ops Manager,Not specified,Not specified,Blocked
+MS-015,Marketing,Confirm loyalty banner tags,Marketing Lead,Pending network sign-off,Week 1,In progress
+MS-016,Supply Chain,Validate initial stock allocation,Supply Chain Analyst,Needs prior milestone completion,Week 2,Draft
+MS-017,IT,Verify POS & SSO readiness,IT Lead,Awaiting legal/brand check,Week 3,Pending
+MS-018,Store Ops,Confirm shift opening checklist,Store Ops Manager,Vendor ETA unconfirmed,Week 4,At risk
+MS-019,Marketing,Review promo pricing copy,Marketing Lead,Not specified,Not specified,Blocked
+MS-020,Supply Chain,Check safety stock buffers,Supply Chain Analyst,Needs check - missing target week,Not specified,Needs check
+MS-021,IT,Validate store Wi-Fi failover,IT Lead,Needs prior milestone completion,Week 2,Draft
+MS-022,Store Ops,Audit checkout lane signage,Store Ops Manager,Awaiting legal/brand check,Week 3,Pending
+MS-023,Marketing,Approve email launch template,Marketing Lead,Vendor ETA unconfirmed,Week 4,At risk
+MS-024,Supply Chain,Confirm DC dispatch manifest,Supply Chain Analyst,Not specified,Not specified,Blocked
+MS-025,IT,Test barcode scanner sync,IT Lead,Pending network sign-off,Week 1,In progress
+MS-026,Store Ops,Verify returns desk runbook,Store Ops Manager,Needs prior milestone completion,Week 2,Draft
+MS-027,Marketing,Verify window poster assets,Marketing Lead,Awaiting legal/brand check,Week 3,Pending
+MS-028,Supply Chain,Audit receiving dock slots,Supply Chain Analyst,Vendor ETA unconfirmed,Week 4,At risk
+MS-029,IT,Confirm API webhook health,IT Lead,Not specified,Not specified,Blocked
+MS-030,Store Ops,Review manager escalation SOP,Store Ops Manager,Needs check - missing target week,Not specified,Needs check
+MS-031,Marketing,Confirm loyalty banner tags,Marketing Lead,Needs prior milestone completion,Week 2,Draft
+MS-032,Supply Chain,Validate initial stock allocation,Supply Chain Analyst,Awaiting legal/brand check,Week 3,Pending
+MS-033,IT,Verify POS & SSO readiness,IT Lead,Vendor ETA unconfirmed,Week 4,At risk
+MS-034,Store Ops,Confirm shift opening checklist,Store Ops Manager,Not specified,Not specified,Blocked
+MS-035,Marketing,Review promo pricing copy,Marketing Lead,Pending network sign-off,Week 1,In progress
+MS-036,Supply Chain,Check safety stock buffers,Supply Chain Analyst,Needs prior milestone completion,Week 2,Draft
+MS-037,IT,Validate store Wi-Fi failover,IT Lead,Awaiting legal/brand check,Week 3,Pending
+MS-038,Store Ops,Audit checkout lane signage,Store Ops Manager,Vendor ETA unconfirmed,Week 4,At risk
+MS-039,Marketing,Approve email launch template,Marketing Lead,Not specified,Not specified,Blocked
+MS-040,Supply Chain,Confirm DC dispatch manifest,Supply Chain Analyst,Needs check - missing target week,Not specified,Needs check
+MS-041,IT,Test barcode scanner sync,IT Lead,Needs prior milestone completion,Week 2,Draft
+MS-042,Store Ops,Verify returns desk runbook,Store Ops Manager,Awaiting legal/brand check,Week 3,Pending
+MS-043,Marketing,Verify window poster assets,Marketing Lead,Vendor ETA unconfirmed,Week 4,At risk
+MS-044,Supply Chain,Audit receiving dock slots,Supply Chain Analyst,Not specified,Not specified,Blocked
+MS-045,IT,Confirm API webhook health,IT Lead,Pending network sign-off,Week 1,In progress
+MS-046,Store Ops,Review manager escalation SOP,Store Ops Manager,Needs prior milestone completion,Week 2,Draft
+MS-047,Marketing,Confirm loyalty banner tags,Marketing Lead,Awaiting legal/brand check,Week 3,Pending
+MS-048,Supply Chain,Validate initial stock allocation,Supply Chain Analyst,Vendor ETA unconfirmed,Week 4,At risk
+MS-049,IT,Verify POS & SSO readiness,IT Lead,Not specified,Not specified,Blocked
+MS-050,Store Ops,Confirm shift opening checklist,Store Ops Manager,Needs check - missing target week,Not specified,Needs check
+MS-051,Marketing,Review promo pricing copy,Marketing Lead,Needs prior milestone completion,Week 2,Draft
+MS-052,Supply Chain,Check safety stock buffers,Supply Chain Analyst,Awaiting legal/brand check,Week 3,Pending
+MS-053,IT,Validate store Wi-Fi failover,IT Lead,Vendor ETA unconfirmed,Week 4,At risk
+MS-054,Store Ops,Audit checkout lane signage,Store Ops Manager,Not specified,Not specified,Blocked
+MS-055,Marketing,Approve email launch template,Marketing Lead,Pending network sign-off,Week 1,In progress
+MS-056,Supply Chain,Confirm DC dispatch manifest,Supply Chain Analyst,Needs prior milestone completion,Week 2,Draft
+MS-057,IT,Test barcode scanner sync,IT Lead,Awaiting legal/brand check,Week 3,Pending
+MS-058,Store Ops,Verify returns desk runbook,Store Ops Manager,Vendor ETA unconfirmed,Week 4,At risk
+MS-059,Marketing,Verify window poster assets,Marketing Lead,Not specified,Not specified,Blocked
+MS-060,Supply Chain,Audit receiving dock slots,Supply Chain Analyst,Needs check - missing target week,Not specified,Needs check
+MS-061,IT,Confirm API webhook health,IT Lead,Needs prior milestone completion,Week 2,Draft
+MS-062,Store Ops,Review manager escalation SOP,Store Ops Manager,Awaiting legal/brand check,Week 3,Pending
+MS-063,Marketing,Confirm loyalty banner tags,Marketing Lead,Vendor ETA unconfirmed,Week 4,At risk
+MS-064,Supply Chain,Validate initial stock allocation,Supply Chain Analyst,Not specified,Not specified,Blocked
+MS-065,IT,Verify POS & SSO readiness,IT Lead,Pending network sign-off,Week 1,In progress
+MS-066,Store Ops,Confirm shift opening checklist,Store Ops Manager,Needs prior milestone completion,Week 2,Draft
+MS-067,Marketing,Review promo pricing copy,Marketing Lead,Awaiting legal/brand check,Week 3,Pending
+MS-068,Supply Chain,Check safety stock buffers,Supply Chain Analyst,Vendor ETA unconfirmed,Week 4,At risk
+MS-069,IT,Validate store Wi-Fi failover,IT Lead,Not specified,Not specified,Blocked
+MS-070,Store Ops,Audit checkout lane signage,Store Ops Manager,Needs check - missing target week,Not specified,Needs check
+MS-071,Marketing,Approve email launch template,Marketing Lead,Needs prior milestone completion,Week 2,Draft
+MS-072,Supply Chain,Confirm DC dispatch manifest,Supply Chain Analyst,Awaiting legal/brand check,Week 3,Pending
+MS-073,IT,Test barcode scanner sync,IT Lead,Vendor ETA unconfirmed,Week 4,At risk
+MS-074,Store Ops,Verify returns desk runbook,Store Ops Manager,Not specified,Not specified,Blocked
+MS-075,Marketing,Verify window poster assets,Marketing Lead,Pending network sign-off,Week 1,In progress
+MS-076,Supply Chain,Audit receiving dock slots,Supply Chain Analyst,Needs prior milestone completion,Week 2,Draft
+MS-077,IT,Confirm API webhook health,IT Lead,Awaiting legal/brand check,Week 3,Pending
+MS-078,Store Ops,Review manager escalation SOP,Store Ops Manager,Vendor ETA unconfirmed,Week 4,At risk
+MS-079,Marketing,Confirm loyalty banner tags,Marketing Lead,Not specified,Not specified,Blocked
+MS-080,Supply Chain,Validate initial stock allocation,Supply Chain Analyst,Needs check - missing target week,Not specified,Needs check
