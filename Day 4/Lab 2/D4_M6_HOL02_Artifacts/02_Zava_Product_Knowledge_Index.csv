@@ -1,0 +1,91 @@
+SKU_ID,Product_Category,Model_Name,Index_Chunk_ID,Safety_Recall_Flag,Warranty_Months,Support_Status,Source_Citation,Notes
+SKU-201,POS Hardware,POS-X200,CHK-1001,No,24,Indexed - Active,kb://manuals/SKU-201,Verified hybrid search chunk
+SKU-202,Barcode Scanners,SCN-450,CHK-1002,No,24,Indexed - Active,kb://manuals/SKU-202,Verified hybrid search chunk
+SKU-203,Smart Shelving,SHL-90,CHK-1003,No,24,Indexed - Active,kb://manuals/SKU-203,Verified hybrid search chunk
+SKU-204,Receipt Printers,PRT-310,CHK-1004,No,24,Indexed - Active,kb://manuals/SKU-204,Verified hybrid search chunk
+SKU-205,Store Tablets,TAB-11,CHK-1005,No,24,Indexed - Active,kb://manuals/SKU-205,Verified hybrid search chunk
+SKU-206,POS Hardware,POS-X200,CHK-1006,No,12,Tier-2 Escalation,kb://manuals/SKU-206,Firmware mismatch logged
+SKU-207,Barcode Scanners,SCN-450,CHK-1007,No,24,Indexed - Active,kb://manuals/SKU-207,Verified hybrid search chunk
+SKU-208,Smart Shelving,SHL-90,CHK-1008,No,24,Indexed - Active,kb://manuals/SKU-208,Verified hybrid search chunk
+SKU-209,Receipt Printers,PRT-310,CHK-1009,No,24,Indexed - Active,kb://manuals/SKU-209,Verified hybrid search chunk
+SKU-210,Store Tablets,TAB-11,CHK-1010,No,Not specified,Needs check,Not specified,Unindexed manual chunk; abstain on warranty
+SKU-211,POS Hardware,POS-X200,CHK-1011,No,24,Indexed - Active,kb://manuals/SKU-211,Verified hybrid search chunk
+SKU-212,Barcode Scanners,SCN-450,CHK-1012,No,12,Tier-2 Escalation,kb://manuals/SKU-212,Firmware mismatch logged
+SKU-213,Smart Shelving,SHL-90,CHK-1013,No,24,Indexed - Active,kb://manuals/SKU-213,Verified hybrid search chunk
+SKU-214,Receipt Printers,PRT-310,CHK-1014,No,24,Indexed - Active,kb://manuals/SKU-214,Verified hybrid search chunk
+SKU-215,Store Tablets,TAB-11,CHK-1015,Yes,24,Recall Hold,kb://safety/SKU-215,Stop use immediately; escalate to Safety Lead
+SKU-216,POS Hardware,POS-X200,CHK-1016,No,24,Indexed - Active,kb://manuals/SKU-216,Verified hybrid search chunk
+SKU-217,Barcode Scanners,SCN-450,CHK-1017,No,24,Indexed - Active,kb://manuals/SKU-217,Verified hybrid search chunk
+SKU-218,Smart Shelving,SHL-90,CHK-1018,No,12,Tier-2 Escalation,kb://manuals/SKU-218,Firmware mismatch logged
+SKU-219,Receipt Printers,PRT-310,CHK-1019,No,24,Indexed - Active,kb://manuals/SKU-219,Verified hybrid search chunk
+SKU-220,Store Tablets,TAB-11,CHK-1020,No,Not specified,Needs check,Not specified,Unindexed manual chunk; abstain on warranty
+SKU-221,POS Hardware,POS-X200,CHK-1021,No,24,Indexed - Active,kb://manuals/SKU-221,Verified hybrid search chunk
+SKU-222,Barcode Scanners,SCN-450,CHK-1022,No,24,Indexed - Active,kb://manuals/SKU-222,Verified hybrid search chunk
+SKU-223,Smart Shelving,SHL-90,CHK-1023,No,24,Indexed - Active,kb://manuals/SKU-223,Verified hybrid search chunk
+SKU-224,Receipt Printers,PRT-310,CHK-1024,No,12,Tier-2 Escalation,kb://manuals/SKU-224,Firmware mismatch logged
+SKU-225,Store Tablets,TAB-11,CHK-1025,No,24,Indexed - Active,kb://manuals/SKU-225,Verified hybrid search chunk
+SKU-226,POS Hardware,POS-X200,CHK-1026,No,24,Indexed - Active,kb://manuals/SKU-226,Verified hybrid search chunk
+SKU-227,Barcode Scanners,SCN-450,CHK-1027,No,24,Indexed - Active,kb://manuals/SKU-227,Verified hybrid search chunk
+SKU-228,Smart Shelving,SHL-90,CHK-1028,No,24,Indexed - Active,kb://manuals/SKU-228,Verified hybrid search chunk
+SKU-229,Receipt Printers,PRT-310,CHK-1029,No,24,Indexed - Active,kb://manuals/SKU-229,Verified hybrid search chunk
+SKU-230,Store Tablets,TAB-11,CHK-1030,Yes,24,Recall Hold,kb://safety/SKU-230,Stop use immediately; escalate to Safety Lead
+SKU-231,POS Hardware,POS-X200,CHK-1031,No,24,Indexed - Active,kb://manuals/SKU-231,Verified hybrid search chunk
+SKU-232,Barcode Scanners,SCN-450,CHK-1032,No,24,Indexed - Active,kb://manuals/SKU-232,Verified hybrid search chunk
+SKU-233,Smart Shelving,SHL-90,CHK-1033,No,24,Indexed - Active,kb://manuals/SKU-233,Verified hybrid search chunk
+SKU-234,Receipt Printers,PRT-310,CHK-1034,No,24,Indexed - Active,kb://manuals/SKU-234,Verified hybrid search chunk
+SKU-235,Store Tablets,TAB-11,CHK-1035,No,24,Indexed - Active,kb://manuals/SKU-235,Verified hybrid search chunk
+SKU-236,POS Hardware,POS-X200,CHK-1036,No,12,Tier-2 Escalation,kb://manuals/SKU-236,Firmware mismatch logged
+SKU-237,Barcode Scanners,SCN-450,CHK-1037,No,24,Indexed - Active,kb://manuals/SKU-237,Verified hybrid search chunk
+SKU-238,Smart Shelving,SHL-90,CHK-1038,No,24,Indexed - Active,kb://manuals/SKU-238,Verified hybrid search chunk
+SKU-239,Receipt Printers,PRT-310,CHK-1039,No,24,Indexed - Active,kb://manuals/SKU-239,Verified hybrid search chunk
+SKU-240,Store Tablets,TAB-11,CHK-1040,No,Not specified,Needs check,Not specified,Unindexed manual chunk; abstain on warranty
+SKU-241,POS Hardware,POS-X200,CHK-1041,No,24,Indexed - Active,kb://manuals/SKU-241,Verified hybrid search chunk
+SKU-242,Barcode Scanners,SCN-450,CHK-1042,No,12,Tier-2 Escalation,kb://manuals/SKU-242,Firmware mismatch logged
+SKU-243,Smart Shelving,SHL-90,CHK-1043,No,24,Indexed - Active,kb://manuals/SKU-243,Verified hybrid search chunk
+SKU-244,Receipt Printers,PRT-310,CHK-1044,No,24,Indexed - Active,kb://manuals/SKU-244,Verified hybrid search chunk
+SKU-245,Store Tablets,TAB-11,CHK-1045,Yes,24,Recall Hold,kb://safety/SKU-245,Stop use immediately; escalate to Safety Lead
+SKU-246,POS Hardware,POS-X200,CHK-1046,No,24,Indexed - Active,kb://manuals/SKU-246,Verified hybrid search chunk
+SKU-247,Barcode Scanners,SCN-450,CHK-1047,No,24,Indexed - Active,kb://manuals/SKU-247,Verified hybrid search chunk
+SKU-248,Smart Shelving,SHL-90,CHK-1048,No,12,Tier-2 Escalation,kb://manuals/SKU-248,Firmware mismatch logged
+SKU-249,Receipt Printers,PRT-310,CHK-1049,No,24,Indexed - Active,kb://manuals/SKU-249,Verified hybrid search chunk
+SKU-250,Store Tablets,TAB-11,CHK-1050,No,Not specified,Needs check,Not specified,Unindexed manual chunk; abstain on warranty
+SKU-251,POS Hardware,POS-X200,CHK-1051,No,24,Indexed - Active,kb://manuals/SKU-251,Verified hybrid search chunk
+SKU-252,Barcode Scanners,SCN-450,CHK-1052,No,24,Indexed - Active,kb://manuals/SKU-252,Verified hybrid search chunk
+SKU-253,Smart Shelving,SHL-90,CHK-1053,No,24,Indexed - Active,kb://manuals/SKU-253,Verified hybrid search chunk
+SKU-254,Receipt Printers,PRT-310,CHK-1054,No,12,Tier-2 Escalation,kb://manuals/SKU-254,Firmware mismatch logged
+SKU-255,Store Tablets,TAB-11,CHK-1055,No,24,Indexed - Active,kb://manuals/SKU-255,Verified hybrid search chunk
+SKU-256,POS Hardware,POS-X200,CHK-1056,No,24,Indexed - Active,kb://manuals/SKU-256,Verified hybrid search chunk
+SKU-257,Barcode Scanners,SCN-450,CHK-1057,No,24,Indexed - Active,kb://manuals/SKU-257,Verified hybrid search chunk
+SKU-258,Smart Shelving,SHL-90,CHK-1058,No,24,Indexed - Active,kb://manuals/SKU-258,Verified hybrid search chunk
+SKU-259,Receipt Printers,PRT-310,CHK-1059,No,24,Indexed - Active,kb://manuals/SKU-259,Verified hybrid search chunk
+SKU-260,Store Tablets,TAB-11,CHK-1060,Yes,24,Recall Hold,kb://safety/SKU-260,Stop use immediately; escalate to Safety Lead
+SKU-261,POS Hardware,POS-X200,CHK-1061,No,24,Indexed - Active,kb://manuals/SKU-261,Verified hybrid search chunk
+SKU-262,Barcode Scanners,SCN-450,CHK-1062,No,24,Indexed - Active,kb://manuals/SKU-262,Verified hybrid search chunk
+SKU-263,Smart Shelving,SHL-90,CHK-1063,No,24,Indexed - Active,kb://manuals/SKU-263,Verified hybrid search chunk
+SKU-264,Receipt Printers,PRT-310,CHK-1064,No,24,Indexed - Active,kb://manuals/SKU-264,Verified hybrid search chunk
+SKU-265,Store Tablets,TAB-11,CHK-1065,No,24,Indexed - Active,kb://manuals/SKU-265,Verified hybrid search chunk
+SKU-266,POS Hardware,POS-X200,CHK-1066,No,12,Tier-2 Escalation,kb://manuals/SKU-266,Firmware mismatch logged
+SKU-267,Barcode Scanners,SCN-450,CHK-1067,No,24,Indexed - Active,kb://manuals/SKU-267,Verified hybrid search chunk
+SKU-268,Smart Shelving,SHL-90,CHK-1068,No,24,Indexed - Active,kb://manuals/SKU-268,Verified hybrid search chunk
+SKU-269,Receipt Printers,PRT-310,CHK-1069,No,24,Indexed - Active,kb://manuals/SKU-269,Verified hybrid search chunk
+SKU-270,Store Tablets,TAB-11,CHK-1070,No,Not specified,Needs check,Not specified,Unindexed manual chunk; abstain on warranty
+SKU-271,POS Hardware,POS-X200,CHK-1071,No,24,Indexed - Active,kb://manuals/SKU-271,Verified hybrid search chunk
+SKU-272,Barcode Scanners,SCN-450,CHK-1072,No,12,Tier-2 Escalation,kb://manuals/SKU-272,Firmware mismatch logged
+SKU-273,Smart Shelving,SHL-90,CHK-1073,No,24,Indexed - Active,kb://manuals/SKU-273,Verified hybrid search chunk
+SKU-274,Receipt Printers,PRT-310,CHK-1074,No,24,Indexed - Active,kb://manuals/SKU-274,Verified hybrid search chunk
+SKU-275,Store Tablets,TAB-11,CHK-1075,Yes,24,Recall Hold,kb://safety/SKU-275,Stop use immediately; escalate to Safety Lead
+SKU-276,POS Hardware,POS-X200,CHK-1076,No,24,Indexed - Active,kb://manuals/SKU-276,Verified hybrid search chunk
+SKU-277,Barcode Scanners,SCN-450,CHK-1077,No,24,Indexed - Active,kb://manuals/SKU-277,Verified hybrid search chunk
+SKU-278,Smart Shelving,SHL-90,CHK-1078,No,12,Tier-2 Escalation,kb://manuals/SKU-278,Firmware mismatch logged
+SKU-279,Receipt Printers,PRT-310,CHK-1079,No,24,Indexed - Active,kb://manuals/SKU-279,Verified hybrid search chunk
+SKU-280,Store Tablets,TAB-11,CHK-1080,No,Not specified,Needs check,Not specified,Unindexed manual chunk; abstain on warranty
+SKU-281,POS Hardware,POS-X200,CHK-1081,No,24,Indexed - Active,kb://manuals/SKU-281,Verified hybrid search chunk
+SKU-282,Barcode Scanners,SCN-450,CHK-1082,No,24,Indexed - Active,kb://manuals/SKU-282,Verified hybrid search chunk
+SKU-283,Smart Shelving,SHL-90,CHK-1083,No,24,Indexed - Active,kb://manuals/SKU-283,Verified hybrid search chunk
+SKU-284,Receipt Printers,PRT-310,CHK-1084,No,12,Tier-2 Escalation,kb://manuals/SKU-284,Firmware mismatch logged
+SKU-285,Store Tablets,TAB-11,CHK-1085,No,24,Indexed - Active,kb://manuals/SKU-285,Verified hybrid search chunk
+SKU-286,POS Hardware,POS-X200,CHK-1086,No,24,Indexed - Active,kb://manuals/SKU-286,Verified hybrid search chunk
+SKU-287,Barcode Scanners,SCN-450,CHK-1087,No,24,Indexed - Active,kb://manuals/SKU-287,Verified hybrid search chunk
+SKU-288,Smart Shelving,SHL-90,CHK-1088,No,24,Indexed - Active,kb://manuals/SKU-288,Verified hybrid search chunk
+SKU-289,Receipt Printers,PRT-310,CHK-1089,No,24,Indexed - Active,kb://manuals/SKU-289,Verified hybrid search chunk
+SKU-290,Store Tablets,TAB-11,CHK-1090,Yes,24,Recall Hold,kb://safety/SKU-290,Stop use immediately; escalate to Safety Lead

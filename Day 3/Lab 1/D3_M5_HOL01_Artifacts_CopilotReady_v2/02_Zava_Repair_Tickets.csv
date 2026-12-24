@@ -1,0 +1,91 @@
+Repair_ID,Store_ID,Device_Type,Warranty_Status,Estimated_Cost_USD,Priority,Status,Manager_Approval,Diagnostics_Status,Owner_Role,Blocker_Or_Note
+RPR-601,Pune,Handheld Scanner,In warranty,120,Medium,Completed,Approved,Completed,Repair Technician,Closed and returned to store
+RPR-602,Mumbai,POS Terminal,In warranty,120,Low,Completed,Approved,Completed,IT Lead,Closed and returned to store
+RPR-603,Bengaluru,Store Laptop,In warranty,120,Medium,Completed,Approved,Completed,Service Manager,Closed and returned to store
+RPR-604,Hyderabad,Loaner Tablet,In warranty,45,Low,Completed,Approved,Completed,Store Coordinator,Closed and returned to store
+RPR-605,Chennai,Receipt Printer,In warranty,75,Medium,Completed,Approved,Completed,Warranty Specialist,Closed and returned to store
+RPR-606,Pune,Handheld Scanner,Out of warranty,85,Medium,In repair,Approved,Completed,Repair Technician,Bench repair in progress
+RPR-607,Mumbai,POS Terminal,In warranty,45,Medium,Completed,Approved,Completed,IT Lead,Closed and returned to store
+RPR-608,Bengaluru,Store Laptop,In warranty,45,Low,Completed,Approved,Completed,Service Manager,Closed and returned to store
+RPR-609,Hyderabad,Loaner Tablet,In warranty,0,Medium,Completed,Approved,Completed,Store Coordinator,Closed and returned to store
+RPR-610,Chennai,Receipt Printer,In warranty,Not specified,Medium,Needs check,Pending,Not specified,Warranty Specialist,Incomplete diagnostics and cost estimate
+RPR-611,Pune,Handheld Scanner,In warranty,120,Medium,Completed,Approved,Completed,Repair Technician,Closed and returned to store
+RPR-612,Mumbai,POS Terminal,In warranty,Not specified,High,Safety hold,Pending,Not specified,IT Lead,Battery swelling/thermal safety hold; escalate to IT Lead immediately
+RPR-613,Bengaluru,Store Laptop,In warranty,75,Medium,Completed,Approved,Completed,Service Manager,Closed and returned to store
+RPR-614,Hyderabad,Loaner Tablet,In warranty,0,Low,Completed,Approved,Completed,Store Coordinator,Closed and returned to store
+RPR-615,Chennai,Receipt Printer,Out of warranty,210,High,Needs approval,Pending,Completed,Warranty Specialist,Out of warranty > $150; Service Manager approval required
+RPR-616,Pune,Handheld Scanner,In warranty,75,Low,Completed,Approved,Completed,Repair Technician,Closed and returned to store
+RPR-617,Mumbai,POS Terminal,In warranty,75,Medium,Completed,Approved,Completed,IT Lead,Closed and returned to store
+RPR-618,Bengaluru,Store Laptop,Out of warranty,110,Medium,In repair,Approved,Completed,Service Manager,Bench repair in progress
+RPR-619,Hyderabad,Loaner Tablet,In warranty,45,Medium,Completed,Approved,Completed,Store Coordinator,Closed and returned to store
+RPR-620,Chennai,Receipt Printer,In warranty,Not specified,Medium,Needs check,Pending,Not specified,Warranty Specialist,Incomplete diagnostics and cost estimate
+RPR-621,Pune,Handheld Scanner,In warranty,120,Medium,Completed,Approved,Completed,Repair Technician,Closed and returned to store
+RPR-622,Mumbai,POS Terminal,In warranty,0,Low,Completed,Approved,Completed,IT Lead,Closed and returned to store
+RPR-623,Bengaluru,Store Laptop,In warranty,0,Medium,Completed,Approved,Completed,Service Manager,Closed and returned to store
+RPR-624,Hyderabad,Loaner Tablet,In warranty,Not specified,High,Safety hold,Pending,Not specified,Store Coordinator,Battery swelling/thermal safety hold; escalate to IT Lead immediately
+RPR-625,Chennai,Receipt Printer,In warranty,0,Medium,Completed,Approved,Completed,Warranty Specialist,Closed and returned to store
+RPR-626,Pune,Handheld Scanner,In warranty,120,Low,Completed,Approved,Completed,Repair Technician,Closed and returned to store
+RPR-627,Mumbai,POS Terminal,In warranty,75,Medium,Completed,Approved,Completed,IT Lead,Closed and returned to store
+RPR-628,Bengaluru,Store Laptop,In warranty,45,Low,Completed,Approved,Completed,Service Manager,Closed and returned to store
+RPR-629,Hyderabad,Loaner Tablet,In warranty,75,Medium,Completed,Approved,Completed,Store Coordinator,Closed and returned to store
+RPR-630,Chennai,Receipt Printer,Out of warranty,210,High,Needs approval,Pending,Completed,Warranty Specialist,Out of warranty > $150; Service Manager approval required
+RPR-631,Pune,Handheld Scanner,In warranty,0,Medium,Completed,Approved,Completed,Repair Technician,Closed and returned to store
+RPR-632,Mumbai,POS Terminal,In warranty,75,Low,Completed,Approved,Completed,IT Lead,Closed and returned to store
+RPR-633,Bengaluru,Store Laptop,In warranty,0,Medium,Completed,Approved,Completed,Service Manager,Closed and returned to store
+RPR-634,Hyderabad,Loaner Tablet,In warranty,0,Low,Completed,Approved,Completed,Store Coordinator,Closed and returned to store
+RPR-635,Chennai,Receipt Printer,In warranty,75,Medium,Completed,Approved,Completed,Warranty Specialist,Closed and returned to store
+RPR-636,Pune,Handheld Scanner,In warranty,Not specified,High,Safety hold,Pending,Not specified,Repair Technician,Battery swelling/thermal safety hold; escalate to IT Lead immediately
+RPR-637,Mumbai,POS Terminal,In warranty,45,Medium,Completed,Approved,Completed,IT Lead,Closed and returned to store
+RPR-638,Bengaluru,Store Laptop,In warranty,120,Low,Completed,Approved,Completed,Service Manager,Closed and returned to store
+RPR-639,Hyderabad,Loaner Tablet,In warranty,0,Medium,Completed,Approved,Completed,Store Coordinator,Closed and returned to store
+RPR-640,Chennai,Receipt Printer,In warranty,Not specified,Medium,Needs check,Pending,Not specified,Warranty Specialist,Incomplete diagnostics and cost estimate
+RPR-641,Pune,Handheld Scanner,In warranty,0,Medium,Completed,Approved,Completed,Repair Technician,Closed and returned to store
+RPR-642,Mumbai,POS Terminal,Out of warranty,110,Medium,In repair,Approved,Completed,IT Lead,Bench repair in progress
+RPR-643,Bengaluru,Store Laptop,In warranty,75,Medium,Completed,Approved,Completed,Service Manager,Closed and returned to store
+RPR-644,Hyderabad,Loaner Tablet,In warranty,120,Low,Completed,Approved,Completed,Store Coordinator,Closed and returned to store
+RPR-645,Chennai,Receipt Printer,Out of warranty,175,High,Needs approval,Pending,Completed,Warranty Specialist,Out of warranty > $150; Service Manager approval required
+RPR-646,Pune,Handheld Scanner,In warranty,0,Low,Completed,Approved,Completed,Repair Technician,Closed and returned to store
+RPR-647,Mumbai,POS Terminal,In warranty,0,Medium,Completed,Approved,Completed,IT Lead,Closed and returned to store
+RPR-648,Bengaluru,Store Laptop,In warranty,Not specified,High,Safety hold,Pending,Not specified,Service Manager,Battery swelling/thermal safety hold; escalate to IT Lead immediately
+RPR-649,Hyderabad,Loaner Tablet,In warranty,75,Medium,Completed,Approved,Completed,Store Coordinator,Closed and returned to store
+RPR-650,Chennai,Receipt Printer,In warranty,Not specified,Medium,Needs check,Pending,Not specified,Warranty Specialist,Incomplete diagnostics and cost estimate
+RPR-651,Pune,Handheld Scanner,In warranty,120,Medium,Completed,Approved,Completed,Repair Technician,Closed and returned to store
+RPR-652,Mumbai,POS Terminal,In warranty,0,Low,Completed,Approved,Completed,IT Lead,Closed and returned to store
+RPR-653,Bengaluru,Store Laptop,In warranty,75,Medium,Completed,Approved,Completed,Service Manager,Closed and returned to store
+RPR-654,Hyderabad,Loaner Tablet,Out of warranty,140,Medium,In repair,Approved,Completed,Store Coordinator,Bench repair in progress
+RPR-655,Chennai,Receipt Printer,In warranty,45,Medium,Completed,Approved,Completed,Warranty Specialist,Closed and returned to store
+RPR-656,Pune,Handheld Scanner,In warranty,75,Low,Completed,Approved,Completed,Repair Technician,Closed and returned to store
+RPR-657,Mumbai,POS Terminal,In warranty,120,Medium,Completed,Approved,Completed,IT Lead,Closed and returned to store
+RPR-658,Bengaluru,Store Laptop,In warranty,75,Low,Completed,Approved,Completed,Service Manager,Closed and returned to store
+RPR-659,Hyderabad,Loaner Tablet,In warranty,45,Medium,Completed,Approved,Completed,Store Coordinator,Closed and returned to store
+RPR-660,Chennai,Receipt Printer,In warranty,Not specified,High,Safety hold,Pending,Not specified,Warranty Specialist,Battery swelling/thermal safety hold; escalate to IT Lead immediately
+RPR-661,Pune,Handheld Scanner,In warranty,45,Medium,Completed,Approved,Completed,Repair Technician,Closed and returned to store
+RPR-662,Mumbai,POS Terminal,In warranty,120,Low,Completed,Approved,Completed,IT Lead,Closed and returned to store
+RPR-663,Bengaluru,Store Laptop,In warranty,120,Medium,Completed,Approved,Completed,Service Manager,Closed and returned to store
+RPR-664,Hyderabad,Loaner Tablet,In warranty,45,Low,Completed,Approved,Completed,Store Coordinator,Closed and returned to store
+RPR-665,Chennai,Receipt Printer,In warranty,0,Medium,Completed,Approved,Completed,Warranty Specialist,Closed and returned to store
+RPR-666,Pune,Handheld Scanner,Out of warranty,110,Medium,In repair,Approved,Completed,Repair Technician,Bench repair in progress
+RPR-667,Mumbai,POS Terminal,In warranty,0,Medium,Completed,Approved,Completed,IT Lead,Closed and returned to store
+RPR-668,Bengaluru,Store Laptop,In warranty,0,Low,Completed,Approved,Completed,Service Manager,Closed and returned to store
+RPR-669,Hyderabad,Loaner Tablet,In warranty,45,Medium,Completed,Approved,Completed,Store Coordinator,Closed and returned to store
+RPR-670,Chennai,Receipt Printer,In warranty,Not specified,Medium,Needs check,Pending,Not specified,Warranty Specialist,Incomplete diagnostics and cost estimate
+RPR-671,Pune,Handheld Scanner,In warranty,0,Medium,Completed,Approved,Completed,Repair Technician,Closed and returned to store
+RPR-672,Mumbai,POS Terminal,In warranty,Not specified,High,Safety hold,Pending,Not specified,IT Lead,Battery swelling/thermal safety hold; escalate to IT Lead immediately
+RPR-673,Bengaluru,Store Laptop,In warranty,75,Medium,Completed,Approved,Completed,Service Manager,Closed and returned to store
+RPR-674,Hyderabad,Loaner Tablet,In warranty,75,Low,Completed,Approved,Completed,Store Coordinator,Closed and returned to store
+RPR-675,Chennai,Receipt Printer,Out of warranty,240,High,Needs approval,Pending,Completed,Warranty Specialist,Out of warranty > $150; Service Manager approval required
+RPR-676,Pune,Handheld Scanner,In warranty,75,Low,Completed,Approved,Completed,Repair Technician,Closed and returned to store
+RPR-677,Mumbai,POS Terminal,In warranty,0,Medium,Completed,Approved,Completed,IT Lead,Closed and returned to store
+RPR-678,Bengaluru,Store Laptop,Out of warranty,140,Medium,In repair,Approved,Completed,Service Manager,Bench repair in progress
+RPR-679,Hyderabad,Loaner Tablet,In warranty,120,Medium,Completed,Approved,Completed,Store Coordinator,Closed and returned to store
+RPR-680,Chennai,Receipt Printer,In warranty,Not specified,Medium,Needs check,Pending,Not specified,Warranty Specialist,Incomplete diagnostics and cost estimate
+RPR-681,Pune,Handheld Scanner,In warranty,75,Medium,Completed,Approved,Completed,Repair Technician,Closed and returned to store
+RPR-682,Mumbai,POS Terminal,In warranty,120,Low,Completed,Approved,Completed,IT Lead,Closed and returned to store
+RPR-683,Bengaluru,Store Laptop,In warranty,45,Medium,Completed,Approved,Completed,Service Manager,Closed and returned to store
+RPR-684,Hyderabad,Loaner Tablet,In warranty,Not specified,High,Safety hold,Pending,Not specified,Store Coordinator,Battery swelling/thermal safety hold; escalate to IT Lead immediately
+RPR-685,Chennai,Receipt Printer,In warranty,75,Medium,Completed,Approved,Completed,Warranty Specialist,Closed and returned to store
+RPR-686,Pune,Handheld Scanner,In warranty,75,Low,Completed,Approved,Completed,Repair Technician,Closed and returned to store
+RPR-687,Mumbai,POS Terminal,In warranty,45,Medium,Completed,Approved,Completed,IT Lead,Closed and returned to store
+RPR-688,Bengaluru,Store Laptop,In warranty,75,Low,Completed,Approved,Completed,Service Manager,Closed and returned to store
+RPR-689,Hyderabad,Loaner Tablet,In warranty,75,Medium,Completed,Approved,Completed,Store Coordinator,Closed and returned to store
+RPR-690,Chennai,Receipt Printer,Out of warranty,210,High,Needs approval,Pending,Completed,Warranty Specialist,Out of warranty > $150; Service Manager approval required

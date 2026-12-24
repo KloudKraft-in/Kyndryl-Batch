@@ -1,0 +1,91 @@
+Ticket_ID,Campus_Zone,Domain,Assigned_Agent,Requester_Role,Priority,Status,Escalation_Flag,SLA_Target,Owner_Role,Notes
+CMP-801,North Hall,Admissions,Admissions Agent,Student,Medium,Open,No,24h,Admissions Officer,Transcript & intake verification queued in North Hall
+CMP-802,Science Quad,Registrar,Registrar Agent,Student,Medium,Open,No,24h,Academic Advisor,Prerequisite & course seat check queued in Science Quad
+CMP-803,Library Commons,Campus IT,Campus IT Agent,Student,Low,Resolved,No,48h,Helpdesk Lead,SSO / LMS / lab Wi-Fi diagnostics completed
+CMP-804,West Residence,Housing,Housing Agent,Faculty,Medium,Open,No,24h,Residence Coordinator,Dorm assignment & meal-plan check queued in West Residence
+CMP-805,Main Admin,Admissions,Admissions Agent,Student,Medium,Open,No,24h,Admissions Officer,Transcript & intake verification queued in Main Admin
+CMP-806,North Hall,Registrar,Registrar Agent,Student,High,In routing,Yes,24h,Academic Advisor,Cross-agent handoff required
+CMP-807,Science Quad,Campus IT,Campus IT Agent,Student,Medium,Open,No,24h,Helpdesk Lead,SSO / LMS / lab Wi-Fi diagnostics queued in Science Quad
+CMP-808,Library Commons,Housing,Housing Agent,Faculty,Medium,Open,No,24h,Residence Coordinator,Dorm assignment & meal-plan check queued in Library Commons
+CMP-809,West Residence,Admissions,Admissions Agent,Student,Low,Resolved,No,48h,Admissions Officer,Transcript & intake verification completed
+CMP-810,Main Admin,Registrar,Registrar Agent,Student,Medium,Needs check,Yes,Not specified,Academic Advisor,Missing documentation; hold pending verification
+CMP-811,North Hall,Campus IT,Campus IT Agent,Student,Medium,Open,No,24h,Helpdesk Lead,SSO / LMS / lab Wi-Fi diagnostics queued in North Hall
+CMP-812,Science Quad,Housing,Housing Agent,Faculty,High,In routing,Yes,24h,Residence Coordinator,Cross-agent handoff required
+CMP-813,Library Commons,Admissions,Admissions Agent,Student,Medium,Open,No,24h,Admissions Officer,Transcript & intake verification queued in Library Commons
+CMP-814,West Residence,Registrar,Registrar Agent,Student,Medium,Open,No,24h,Academic Advisor,Prerequisite & course seat check queued in West Residence
+CMP-815,Main Admin,Campus IT,Campus IT Agent,Student,Critical,Escalated,Yes,Not specified,Campus Duty Officer,Safety/access outage; isolated from auto-close
+CMP-816,North Hall,Housing,Housing Agent,Faculty,Medium,Open,No,24h,Residence Coordinator,Dorm assignment & meal-plan check queued in North Hall
+CMP-817,Science Quad,Admissions,Admissions Agent,Student,Medium,Open,No,24h,Admissions Officer,Transcript & intake verification queued in Science Quad
+CMP-818,Library Commons,Registrar,Registrar Agent,Student,High,In routing,Yes,24h,Academic Advisor,Cross-agent handoff required
+CMP-819,West Residence,Campus IT,Campus IT Agent,Student,Medium,Open,No,24h,Helpdesk Lead,SSO / LMS / lab Wi-Fi diagnostics queued in West Residence
+CMP-820,Main Admin,Housing,Housing Agent,Faculty,Medium,Needs check,Yes,Not specified,Residence Coordinator,Missing documentation; hold pending verification
+CMP-821,North Hall,Admissions,Admissions Agent,Student,Low,Resolved,No,48h,Admissions Officer,Transcript & intake verification completed
+CMP-822,Science Quad,Registrar,Registrar Agent,Student,Medium,Open,No,24h,Academic Advisor,Prerequisite & course seat check queued in Science Quad
+CMP-823,Library Commons,Campus IT,Campus IT Agent,Student,Medium,Open,No,24h,Helpdesk Lead,SSO / LMS / lab Wi-Fi diagnostics queued in Library Commons
+CMP-824,West Residence,Housing,Housing Agent,Faculty,High,In routing,Yes,24h,Residence Coordinator,Cross-agent handoff required
+CMP-825,Main Admin,Admissions,Admissions Agent,Student,Medium,Open,No,24h,Admissions Officer,Transcript & intake verification queued in Main Admin
+CMP-826,North Hall,Registrar,Registrar Agent,Student,Medium,Open,No,24h,Academic Advisor,Prerequisite & course seat check queued in North Hall
+CMP-827,Science Quad,Campus IT,Campus IT Agent,Student,Low,Resolved,No,48h,Helpdesk Lead,SSO / LMS / lab Wi-Fi diagnostics completed
+CMP-828,Library Commons,Housing,Housing Agent,Faculty,Medium,Open,No,24h,Residence Coordinator,Dorm assignment & meal-plan check queued in Library Commons
+CMP-829,West Residence,Admissions,Admissions Agent,Student,Medium,Open,No,24h,Admissions Officer,Transcript & intake verification queued in West Residence
+CMP-830,Main Admin,Registrar,Registrar Agent,Student,Critical,Escalated,Yes,Not specified,Campus Duty Officer,Safety/access outage; isolated from auto-close
+CMP-831,North Hall,Campus IT,Campus IT Agent,Student,Medium,Open,No,24h,Helpdesk Lead,SSO / LMS / lab Wi-Fi diagnostics queued in North Hall
+CMP-832,Science Quad,Housing,Housing Agent,Faculty,Medium,Open,No,24h,Residence Coordinator,Dorm assignment & meal-plan check queued in Science Quad
+CMP-833,Library Commons,Admissions,Admissions Agent,Student,Low,Resolved,No,48h,Admissions Officer,Transcript & intake verification completed
+CMP-834,West Residence,Registrar,Registrar Agent,Student,Medium,Open,No,24h,Academic Advisor,Prerequisite & course seat check queued in West Residence
+CMP-835,Main Admin,Campus IT,Campus IT Agent,Student,Medium,Open,No,24h,Helpdesk Lead,SSO / LMS / lab Wi-Fi diagnostics queued in Main Admin
+CMP-836,North Hall,Housing,Housing Agent,Faculty,High,In routing,Yes,24h,Residence Coordinator,Cross-agent handoff required
+CMP-837,Science Quad,Admissions,Admissions Agent,Student,Medium,Open,No,24h,Admissions Officer,Transcript & intake verification queued in Science Quad
+CMP-838,Library Commons,Registrar,Registrar Agent,Student,Medium,Open,No,24h,Academic Advisor,Prerequisite & course seat check queued in Library Commons
+CMP-839,West Residence,Campus IT,Campus IT Agent,Student,Low,Resolved,No,48h,Helpdesk Lead,SSO / LMS / lab Wi-Fi diagnostics completed
+CMP-840,Main Admin,Housing,Housing Agent,Faculty,Medium,Needs check,Yes,Not specified,Residence Coordinator,Missing documentation; hold pending verification
+CMP-841,North Hall,Admissions,Admissions Agent,Student,Medium,Open,No,24h,Admissions Officer,Transcript & intake verification queued in North Hall
+CMP-842,Science Quad,Registrar,Registrar Agent,Student,High,In routing,Yes,24h,Academic Advisor,Cross-agent handoff required
+CMP-843,Library Commons,Campus IT,Campus IT Agent,Student,Medium,Open,No,24h,Helpdesk Lead,SSO / LMS / lab Wi-Fi diagnostics queued in Library Commons
+CMP-844,West Residence,Housing,Housing Agent,Faculty,Medium,Open,No,24h,Residence Coordinator,Dorm assignment & meal-plan check queued in West Residence
+CMP-845,Main Admin,Admissions,Admissions Agent,Student,Critical,Escalated,Yes,Not specified,Campus Duty Officer,Safety/access outage; isolated from auto-close
+CMP-846,North Hall,Registrar,Registrar Agent,Student,Medium,Open,No,24h,Academic Advisor,Prerequisite & course seat check queued in North Hall
+CMP-847,Science Quad,Campus IT,Campus IT Agent,Student,Medium,Open,No,24h,Helpdesk Lead,SSO / LMS / lab Wi-Fi diagnostics queued in Science Quad
+CMP-848,Library Commons,Housing,Housing Agent,Faculty,High,In routing,Yes,24h,Residence Coordinator,Cross-agent handoff required
+CMP-849,West Residence,Admissions,Admissions Agent,Student,Medium,Open,No,24h,Admissions Officer,Transcript & intake verification queued in West Residence
+CMP-850,Main Admin,Registrar,Registrar Agent,Student,Medium,Needs check,Yes,Not specified,Academic Advisor,Missing documentation; hold pending verification
+CMP-851,North Hall,Campus IT,Campus IT Agent,Student,Low,Resolved,No,48h,Helpdesk Lead,SSO / LMS / lab Wi-Fi diagnostics completed
+CMP-852,Science Quad,Housing,Housing Agent,Faculty,Medium,Open,No,24h,Residence Coordinator,Dorm assignment & meal-plan check queued in Science Quad
+CMP-853,Library Commons,Admissions,Admissions Agent,Student,Medium,Open,No,24h,Admissions Officer,Transcript & intake verification queued in Library Commons
+CMP-854,West Residence,Registrar,Registrar Agent,Student,High,In routing,Yes,24h,Academic Advisor,Cross-agent handoff required
+CMP-855,Main Admin,Campus IT,Campus IT Agent,Student,Medium,Open,No,24h,Helpdesk Lead,SSO / LMS / lab Wi-Fi diagnostics queued in Main Admin
+CMP-856,North Hall,Housing,Housing Agent,Faculty,Medium,Open,No,24h,Residence Coordinator,Dorm assignment & meal-plan check queued in North Hall
+CMP-857,Science Quad,Admissions,Admissions Agent,Student,Low,Resolved,No,48h,Admissions Officer,Transcript & intake verification completed
+CMP-858,Library Commons,Registrar,Registrar Agent,Student,Medium,Open,No,24h,Academic Advisor,Prerequisite & course seat check queued in Library Commons
+CMP-859,West Residence,Campus IT,Campus IT Agent,Student,Medium,Open,No,24h,Helpdesk Lead,SSO / LMS / lab Wi-Fi diagnostics queued in West Residence
+CMP-860,Main Admin,Housing,Housing Agent,Faculty,Critical,Escalated,Yes,Not specified,Campus Duty Officer,Safety/access outage; isolated from auto-close
+CMP-861,North Hall,Admissions,Admissions Agent,Student,Medium,Open,No,24h,Admissions Officer,Transcript & intake verification queued in North Hall
+CMP-862,Science Quad,Registrar,Registrar Agent,Student,Medium,Open,No,24h,Academic Advisor,Prerequisite & course seat check queued in Science Quad
+CMP-863,Library Commons,Campus IT,Campus IT Agent,Student,Low,Resolved,No,48h,Helpdesk Lead,SSO / LMS / lab Wi-Fi diagnostics completed
+CMP-864,West Residence,Housing,Housing Agent,Faculty,Medium,Open,No,24h,Residence Coordinator,Dorm assignment & meal-plan check queued in West Residence
+CMP-865,Main Admin,Admissions,Admissions Agent,Student,Medium,Open,No,24h,Admissions Officer,Transcript & intake verification queued in Main Admin
+CMP-866,North Hall,Registrar,Registrar Agent,Student,High,In routing,Yes,24h,Academic Advisor,Cross-agent handoff required
+CMP-867,Science Quad,Campus IT,Campus IT Agent,Student,Medium,Open,No,24h,Helpdesk Lead,SSO / LMS / lab Wi-Fi diagnostics queued in Science Quad
+CMP-868,Library Commons,Housing,Housing Agent,Faculty,Medium,Open,No,24h,Residence Coordinator,Dorm assignment & meal-plan check queued in Library Commons
+CMP-869,West Residence,Admissions,Admissions Agent,Student,Low,Resolved,No,48h,Admissions Officer,Transcript & intake verification completed
+CMP-870,Main Admin,Registrar,Registrar Agent,Student,Medium,Needs check,Yes,Not specified,Academic Advisor,Missing documentation; hold pending verification
+CMP-871,North Hall,Campus IT,Campus IT Agent,Student,Medium,Open,No,24h,Helpdesk Lead,SSO / LMS / lab Wi-Fi diagnostics queued in North Hall
+CMP-872,Science Quad,Housing,Housing Agent,Faculty,High,In routing,Yes,24h,Residence Coordinator,Cross-agent handoff required
+CMP-873,Library Commons,Admissions,Admissions Agent,Student,Medium,Open,No,24h,Admissions Officer,Transcript & intake verification queued in Library Commons
+CMP-874,West Residence,Registrar,Registrar Agent,Student,Medium,Open,No,24h,Academic Advisor,Prerequisite & course seat check queued in West Residence
+CMP-875,Main Admin,Campus IT,Campus IT Agent,Student,Critical,Escalated,Yes,Not specified,Campus Duty Officer,Safety/access outage; isolated from auto-close
+CMP-876,North Hall,Housing,Housing Agent,Faculty,Medium,Open,No,24h,Residence Coordinator,Dorm assignment & meal-plan check queued in North Hall
+CMP-877,Science Quad,Admissions,Admissions Agent,Student,Medium,Open,No,24h,Admissions Officer,Transcript & intake verification queued in Science Quad
+CMP-878,Library Commons,Registrar,Registrar Agent,Student,High,In routing,Yes,24h,Academic Advisor,Cross-agent handoff required
+CMP-879,West Residence,Campus IT,Campus IT Agent,Student,Medium,Open,No,24h,Helpdesk Lead,SSO / LMS / lab Wi-Fi diagnostics queued in West Residence
+CMP-880,Main Admin,Housing,Housing Agent,Faculty,Medium,Needs check,Yes,Not specified,Residence Coordinator,Missing documentation; hold pending verification
+CMP-881,North Hall,Admissions,Admissions Agent,Student,Low,Resolved,No,48h,Admissions Officer,Transcript & intake verification completed
+CMP-882,Science Quad,Registrar,Registrar Agent,Student,Medium,Open,No,24h,Academic Advisor,Prerequisite & course seat check queued in Science Quad
+CMP-883,Library Commons,Campus IT,Campus IT Agent,Student,Medium,Open,No,24h,Helpdesk Lead,SSO / LMS / lab Wi-Fi diagnostics queued in Library Commons
+CMP-884,West Residence,Housing,Housing Agent,Faculty,High,In routing,Yes,24h,Residence Coordinator,Cross-agent handoff required
+CMP-885,Main Admin,Admissions,Admissions Agent,Student,Medium,Open,No,24h,Admissions Officer,Transcript & intake verification queued in Main Admin
+CMP-886,North Hall,Registrar,Registrar Agent,Student,Medium,Open,No,24h,Academic Advisor,Prerequisite & course seat check queued in North Hall
+CMP-887,Science Quad,Campus IT,Campus IT Agent,Student,Low,Resolved,No,48h,Helpdesk Lead,SSO / LMS / lab Wi-Fi diagnostics completed
+CMP-888,Library Commons,Housing,Housing Agent,Faculty,Medium,Open,No,24h,Residence Coordinator,Dorm assignment & meal-plan check queued in Library Commons
+CMP-889,West Residence,Admissions,Admissions Agent,Student,Medium,Open,No,24h,Admissions Officer,Transcript & intake verification queued in West Residence
+CMP-890,Main Admin,Registrar,Registrar Agent,Student,Critical,Escalated,Yes,Not specified,Campus Duty Officer,Safety/access outage; isolated from auto-close

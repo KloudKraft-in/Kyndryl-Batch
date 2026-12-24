@@ -1,0 +1,91 @@
+Appt_ID,Clinic_Location,Specialty,Provider_Role,Visit_Type,Preferred_Date,Time_Slot,Urgency_Level,Insurance_Verified,Status,Escalation_Flag,Owner_Role,Notes
+APT-901,Clinic 01 - Downtown,Primary Care,Physician (MD),Routine Checkup,2027-01-06,10:30 AM,Routine,Yes,Scheduled,No,Front Desk Lead,Intake complete; reminder queued
+APT-902,Clinic 02 - Westside,Cardiology,Specialist (MD),Follow-Up Consult,2027-01-07,01:00 PM,Routine,Yes,Scheduled,No,Care Coordinator,Intake complete; reminder queued
+APT-903,Clinic 03 - Northpark,Dermatology,Nurse Practitioner,Skin Screening,2027-01-08,02:30 PM,Routine,Yes,Confirmed,No,Triage Nurse,Provider slot reserved and insurance verified
+APT-904,Clinic 04 - Eastgate,Pediatrics,Pediatrician (MD),Wellness Visit,2027-01-11,04:00 PM,Routine,Yes,Scheduled,No,Billing Coordinator,Intake complete; reminder queued
+APT-905,Clinic 05 - Central,Orthopedics,Physiotherapist,Physical Therapy,2027-01-12,09:00 AM,Routine,Yes,Scheduled,No,Clinic Manager,Intake complete; reminder queued
+APT-906,Clinic 01 - Downtown,Primary Care,Physician (MD),Routine Checkup,2027-01-05,10:30 AM,High,Pending,Needs check,Yes,Care Coordinator,Same-day reschedule request; awaiting slot & payer check
+APT-907,Clinic 02 - Westside,Cardiology,Specialist (MD),Follow-Up Consult,2027-01-06,01:00 PM,Routine,Yes,Scheduled,No,Care Coordinator,Intake complete; reminder queued
+APT-908,Clinic 03 - Northpark,Dermatology,Nurse Practitioner,Skin Screening,2027-01-07,02:30 PM,Routine,Yes,Scheduled,No,Triage Nurse,Intake complete; reminder queued
+APT-909,Clinic 04 - Eastgate,Pediatrics,Pediatrician (MD),Wellness Visit,2027-01-08,04:00 PM,Routine,Yes,Confirmed,No,Billing Coordinator,Provider slot reserved and insurance verified
+APT-910,Clinic 05 - Central,Orthopedics,Physiotherapist,Physical Therapy,Not specified,Not specified,Routine,No,Pending verification,Yes,Billing Coordinator,Missing insurance verification and preferred date
+APT-911,Clinic 01 - Downtown,Primary Care,Physician (MD),Routine Checkup,2027-01-12,10:30 AM,Routine,Yes,Scheduled,No,Front Desk Lead,Intake complete; reminder queued
+APT-912,Clinic 02 - Westside,Cardiology,Specialist (MD),Follow-Up Consult,2027-01-05,01:00 PM,High,Pending,Needs check,Yes,Care Coordinator,Same-day reschedule request; awaiting slot & payer check
+APT-913,Clinic 03 - Northpark,Dermatology,Nurse Practitioner,Skin Screening,2027-01-06,02:30 PM,Routine,Yes,Scheduled,No,Triage Nurse,Intake complete; reminder queued
+APT-914,Clinic 04 - Eastgate,Pediatrics,Pediatrician (MD),Wellness Visit,2027-01-07,04:00 PM,Routine,Yes,Scheduled,No,Billing Coordinator,Intake complete; reminder queued
+APT-915,Clinic 05 - Central,Orthopedics,Physiotherapist,Physical Therapy,2027-01-08,09:00 AM,Urgent,Pending,Escalated,Yes,Triage Nurse,Urgent symptom flag; escalate to Triage Nurse immediately — do not auto-book
+APT-916,Clinic 01 - Downtown,Primary Care,Physician (MD),Routine Checkup,2027-01-11,10:30 AM,Routine,Yes,Scheduled,No,Front Desk Lead,Intake complete; reminder queued
+APT-917,Clinic 02 - Westside,Cardiology,Specialist (MD),Follow-Up Consult,2027-01-12,01:00 PM,Routine,Yes,Scheduled,No,Care Coordinator,Intake complete; reminder queued
+APT-918,Clinic 03 - Northpark,Dermatology,Nurse Practitioner,Skin Screening,2027-01-05,02:30 PM,High,Pending,Needs check,Yes,Care Coordinator,Same-day reschedule request; awaiting slot & payer check
+APT-919,Clinic 04 - Eastgate,Pediatrics,Pediatrician (MD),Wellness Visit,2027-01-06,04:00 PM,Routine,Yes,Scheduled,No,Billing Coordinator,Intake complete; reminder queued
+APT-920,Clinic 05 - Central,Orthopedics,Physiotherapist,Physical Therapy,Not specified,Not specified,Routine,No,Pending verification,Yes,Billing Coordinator,Missing insurance verification and preferred date
+APT-921,Clinic 01 - Downtown,Primary Care,Physician (MD),Routine Checkup,2027-01-08,10:30 AM,Routine,Yes,Confirmed,No,Front Desk Lead,Provider slot reserved and insurance verified
+APT-922,Clinic 02 - Westside,Cardiology,Specialist (MD),Follow-Up Consult,2027-01-11,01:00 PM,Routine,Yes,Scheduled,No,Care Coordinator,Intake complete; reminder queued
+APT-923,Clinic 03 - Northpark,Dermatology,Nurse Practitioner,Skin Screening,2027-01-12,02:30 PM,Routine,Yes,Scheduled,No,Triage Nurse,Intake complete; reminder queued
+APT-924,Clinic 04 - Eastgate,Pediatrics,Pediatrician (MD),Wellness Visit,2027-01-05,04:00 PM,High,Pending,Needs check,Yes,Care Coordinator,Same-day reschedule request; awaiting slot & payer check
+APT-925,Clinic 05 - Central,Orthopedics,Physiotherapist,Physical Therapy,2027-01-06,09:00 AM,Routine,Yes,Scheduled,No,Clinic Manager,Intake complete; reminder queued
+APT-926,Clinic 01 - Downtown,Primary Care,Physician (MD),Routine Checkup,2027-01-07,10:30 AM,Routine,Yes,Scheduled,No,Front Desk Lead,Intake complete; reminder queued
+APT-927,Clinic 02 - Westside,Cardiology,Specialist (MD),Follow-Up Consult,2027-01-08,01:00 PM,Routine,Yes,Confirmed,No,Care Coordinator,Provider slot reserved and insurance verified
+APT-928,Clinic 03 - Northpark,Dermatology,Nurse Practitioner,Skin Screening,2027-01-11,02:30 PM,Routine,Yes,Scheduled,No,Triage Nurse,Intake complete; reminder queued
+APT-929,Clinic 04 - Eastgate,Pediatrics,Pediatrician (MD),Wellness Visit,2027-01-12,04:00 PM,Routine,Yes,Scheduled,No,Billing Coordinator,Intake complete; reminder queued
+APT-930,Clinic 05 - Central,Orthopedics,Physiotherapist,Physical Therapy,2027-01-05,09:00 AM,Urgent,Pending,Escalated,Yes,Triage Nurse,Urgent symptom flag; escalate to Triage Nurse immediately — do not auto-book
+APT-931,Clinic 01 - Downtown,Primary Care,Physician (MD),Routine Checkup,2027-01-06,10:30 AM,Routine,Yes,Scheduled,No,Front Desk Lead,Intake complete; reminder queued
+APT-932,Clinic 02 - Westside,Cardiology,Specialist (MD),Follow-Up Consult,2027-01-07,01:00 PM,Routine,Yes,Scheduled,No,Care Coordinator,Intake complete; reminder queued
+APT-933,Clinic 03 - Northpark,Dermatology,Nurse Practitioner,Skin Screening,2027-01-08,02:30 PM,Routine,Yes,Confirmed,No,Triage Nurse,Provider slot reserved and insurance verified
+APT-934,Clinic 04 - Eastgate,Pediatrics,Pediatrician (MD),Wellness Visit,2027-01-11,04:00 PM,Routine,Yes,Scheduled,No,Billing Coordinator,Intake complete; reminder queued
+APT-935,Clinic 05 - Central,Orthopedics,Physiotherapist,Physical Therapy,2027-01-12,09:00 AM,Routine,Yes,Scheduled,No,Clinic Manager,Intake complete; reminder queued
+APT-936,Clinic 01 - Downtown,Primary Care,Physician (MD),Routine Checkup,2027-01-05,10:30 AM,High,Pending,Needs check,Yes,Care Coordinator,Same-day reschedule request; awaiting slot & payer check
+APT-937,Clinic 02 - Westside,Cardiology,Specialist (MD),Follow-Up Consult,2027-01-06,01:00 PM,Routine,Yes,Scheduled,No,Care Coordinator,Intake complete; reminder queued
+APT-938,Clinic 03 - Northpark,Dermatology,Nurse Practitioner,Skin Screening,2027-01-07,02:30 PM,Routine,Yes,Scheduled,No,Triage Nurse,Intake complete; reminder queued
+APT-939,Clinic 04 - Eastgate,Pediatrics,Pediatrician (MD),Wellness Visit,2027-01-08,04:00 PM,Routine,Yes,Confirmed,No,Billing Coordinator,Provider slot reserved and insurance verified
+APT-940,Clinic 05 - Central,Orthopedics,Physiotherapist,Physical Therapy,Not specified,Not specified,Routine,No,Pending verification,Yes,Billing Coordinator,Missing insurance verification and preferred date
+APT-941,Clinic 01 - Downtown,Primary Care,Physician (MD),Routine Checkup,2027-01-12,10:30 AM,Routine,Yes,Scheduled,No,Front Desk Lead,Intake complete; reminder queued
+APT-942,Clinic 02 - Westside,Cardiology,Specialist (MD),Follow-Up Consult,2027-01-05,01:00 PM,High,Pending,Needs check,Yes,Care Coordinator,Same-day reschedule request; awaiting slot & payer check
+APT-943,Clinic 03 - Northpark,Dermatology,Nurse Practitioner,Skin Screening,2027-01-06,02:30 PM,Routine,Yes,Scheduled,No,Triage Nurse,Intake complete; reminder queued
+APT-944,Clinic 04 - Eastgate,Pediatrics,Pediatrician (MD),Wellness Visit,2027-01-07,04:00 PM,Routine,Yes,Scheduled,No,Billing Coordinator,Intake complete; reminder queued
+APT-945,Clinic 05 - Central,Orthopedics,Physiotherapist,Physical Therapy,2027-01-08,09:00 AM,Urgent,Pending,Escalated,Yes,Triage Nurse,Urgent symptom flag; escalate to Triage Nurse immediately — do not auto-book
+APT-946,Clinic 01 - Downtown,Primary Care,Physician (MD),Routine Checkup,2027-01-11,10:30 AM,Routine,Yes,Scheduled,No,Front Desk Lead,Intake complete; reminder queued
+APT-947,Clinic 02 - Westside,Cardiology,Specialist (MD),Follow-Up Consult,2027-01-12,01:00 PM,Routine,Yes,Scheduled,No,Care Coordinator,Intake complete; reminder queued
+APT-948,Clinic 03 - Northpark,Dermatology,Nurse Practitioner,Skin Screening,2027-01-05,02:30 PM,High,Pending,Needs check,Yes,Care Coordinator,Same-day reschedule request; awaiting slot & payer check
+APT-949,Clinic 04 - Eastgate,Pediatrics,Pediatrician (MD),Wellness Visit,2027-01-06,04:00 PM,Routine,Yes,Scheduled,No,Billing Coordinator,Intake complete; reminder queued
+APT-950,Clinic 05 - Central,Orthopedics,Physiotherapist,Physical Therapy,Not specified,Not specified,Routine,No,Pending verification,Yes,Billing Coordinator,Missing insurance verification and preferred date
+APT-951,Clinic 01 - Downtown,Primary Care,Physician (MD),Routine Checkup,2027-01-08,10:30 AM,Routine,Yes,Confirmed,No,Front Desk Lead,Provider slot reserved and insurance verified
+APT-952,Clinic 02 - Westside,Cardiology,Specialist (MD),Follow-Up Consult,2027-01-11,01:00 PM,Routine,Yes,Scheduled,No,Care Coordinator,Intake complete; reminder queued
+APT-953,Clinic 03 - Northpark,Dermatology,Nurse Practitioner,Skin Screening,2027-01-12,02:30 PM,Routine,Yes,Scheduled,No,Triage Nurse,Intake complete; reminder queued
+APT-954,Clinic 04 - Eastgate,Pediatrics,Pediatrician (MD),Wellness Visit,2027-01-05,04:00 PM,High,Pending,Needs check,Yes,Care Coordinator,Same-day reschedule request; awaiting slot & payer check
+APT-955,Clinic 05 - Central,Orthopedics,Physiotherapist,Physical Therapy,2027-01-06,09:00 AM,Routine,Yes,Scheduled,No,Clinic Manager,Intake complete; reminder queued
+APT-956,Clinic 01 - Downtown,Primary Care,Physician (MD),Routine Checkup,2027-01-07,10:30 AM,Routine,Yes,Scheduled,No,Front Desk Lead,Intake complete; reminder queued
+APT-957,Clinic 02 - Westside,Cardiology,Specialist (MD),Follow-Up Consult,2027-01-08,01:00 PM,Routine,Yes,Confirmed,No,Care Coordinator,Provider slot reserved and insurance verified
+APT-958,Clinic 03 - Northpark,Dermatology,Nurse Practitioner,Skin Screening,2027-01-11,02:30 PM,Routine,Yes,Scheduled,No,Triage Nurse,Intake complete; reminder queued
+APT-959,Clinic 04 - Eastgate,Pediatrics,Pediatrician (MD),Wellness Visit,2027-01-12,04:00 PM,Routine,Yes,Scheduled,No,Billing Coordinator,Intake complete; reminder queued
+APT-960,Clinic 05 - Central,Orthopedics,Physiotherapist,Physical Therapy,2027-01-05,09:00 AM,Urgent,Pending,Escalated,Yes,Triage Nurse,Urgent symptom flag; escalate to Triage Nurse immediately — do not auto-book
+APT-961,Clinic 01 - Downtown,Primary Care,Physician (MD),Routine Checkup,2027-01-06,10:30 AM,Routine,Yes,Scheduled,No,Front Desk Lead,Intake complete; reminder queued
+APT-962,Clinic 02 - Westside,Cardiology,Specialist (MD),Follow-Up Consult,2027-01-07,01:00 PM,Routine,Yes,Scheduled,No,Care Coordinator,Intake complete; reminder queued
+APT-963,Clinic 03 - Northpark,Dermatology,Nurse Practitioner,Skin Screening,2027-01-08,02:30 PM,Routine,Yes,Confirmed,No,Triage Nurse,Provider slot reserved and insurance verified
+APT-964,Clinic 04 - Eastgate,Pediatrics,Pediatrician (MD),Wellness Visit,2027-01-11,04:00 PM,Routine,Yes,Scheduled,No,Billing Coordinator,Intake complete; reminder queued
+APT-965,Clinic 05 - Central,Orthopedics,Physiotherapist,Physical Therapy,2027-01-12,09:00 AM,Routine,Yes,Scheduled,No,Clinic Manager,Intake complete; reminder queued
+APT-966,Clinic 01 - Downtown,Primary Care,Physician (MD),Routine Checkup,2027-01-05,10:30 AM,High,Pending,Needs check,Yes,Care Coordinator,Same-day reschedule request; awaiting slot & payer check
+APT-967,Clinic 02 - Westside,Cardiology,Specialist (MD),Follow-Up Consult,2027-01-06,01:00 PM,Routine,Yes,Scheduled,No,Care Coordinator,Intake complete; reminder queued
+APT-968,Clinic 03 - Northpark,Dermatology,Nurse Practitioner,Skin Screening,2027-01-07,02:30 PM,Routine,Yes,Scheduled,No,Triage Nurse,Intake complete; reminder queued
+APT-969,Clinic 04 - Eastgate,Pediatrics,Pediatrician (MD),Wellness Visit,2027-01-08,04:00 PM,Routine,Yes,Confirmed,No,Billing Coordinator,Provider slot reserved and insurance verified
+APT-970,Clinic 05 - Central,Orthopedics,Physiotherapist,Physical Therapy,Not specified,Not specified,Routine,No,Pending verification,Yes,Billing Coordinator,Missing insurance verification and preferred date
+APT-971,Clinic 01 - Downtown,Primary Care,Physician (MD),Routine Checkup,2027-01-12,10:30 AM,Routine,Yes,Scheduled,No,Front Desk Lead,Intake complete; reminder queued
+APT-972,Clinic 02 - Westside,Cardiology,Specialist (MD),Follow-Up Consult,2027-01-05,01:00 PM,High,Pending,Needs check,Yes,Care Coordinator,Same-day reschedule request; awaiting slot & payer check
+APT-973,Clinic 03 - Northpark,Dermatology,Nurse Practitioner,Skin Screening,2027-01-06,02:30 PM,Routine,Yes,Scheduled,No,Triage Nurse,Intake complete; reminder queued
+APT-974,Clinic 04 - Eastgate,Pediatrics,Pediatrician (MD),Wellness Visit,2027-01-07,04:00 PM,Routine,Yes,Scheduled,No,Billing Coordinator,Intake complete; reminder queued
+APT-975,Clinic 05 - Central,Orthopedics,Physiotherapist,Physical Therapy,2027-01-08,09:00 AM,Urgent,Pending,Escalated,Yes,Triage Nurse,Urgent symptom flag; escalate to Triage Nurse immediately — do not auto-book
+APT-976,Clinic 01 - Downtown,Primary Care,Physician (MD),Routine Checkup,2027-01-11,10:30 AM,Routine,Yes,Scheduled,No,Front Desk Lead,Intake complete; reminder queued
+APT-977,Clinic 02 - Westside,Cardiology,Specialist (MD),Follow-Up Consult,2027-01-12,01:00 PM,Routine,Yes,Scheduled,No,Care Coordinator,Intake complete; reminder queued
+APT-978,Clinic 03 - Northpark,Dermatology,Nurse Practitioner,Skin Screening,2027-01-05,02:30 PM,High,Pending,Needs check,Yes,Care Coordinator,Same-day reschedule request; awaiting slot & payer check
+APT-979,Clinic 04 - Eastgate,Pediatrics,Pediatrician (MD),Wellness Visit,2027-01-06,04:00 PM,Routine,Yes,Scheduled,No,Billing Coordinator,Intake complete; reminder queued
+APT-980,Clinic 05 - Central,Orthopedics,Physiotherapist,Physical Therapy,Not specified,Not specified,Routine,No,Pending verification,Yes,Billing Coordinator,Missing insurance verification and preferred date
+APT-981,Clinic 01 - Downtown,Primary Care,Physician (MD),Routine Checkup,2027-01-08,10:30 AM,Routine,Yes,Confirmed,No,Front Desk Lead,Provider slot reserved and insurance verified
+APT-982,Clinic 02 - Westside,Cardiology,Specialist (MD),Follow-Up Consult,2027-01-11,01:00 PM,Routine,Yes,Scheduled,No,Care Coordinator,Intake complete; reminder queued
+APT-983,Clinic 03 - Northpark,Dermatology,Nurse Practitioner,Skin Screening,2027-01-12,02:30 PM,Routine,Yes,Scheduled,No,Triage Nurse,Intake complete; reminder queued
+APT-984,Clinic 04 - Eastgate,Pediatrics,Pediatrician (MD),Wellness Visit,2027-01-05,04:00 PM,High,Pending,Needs check,Yes,Care Coordinator,Same-day reschedule request; awaiting slot & payer check
+APT-985,Clinic 05 - Central,Orthopedics,Physiotherapist,Physical Therapy,2027-01-06,09:00 AM,Routine,Yes,Scheduled,No,Clinic Manager,Intake complete; reminder queued
+APT-986,Clinic 01 - Downtown,Primary Care,Physician (MD),Routine Checkup,2027-01-07,10:30 AM,Routine,Yes,Scheduled,No,Front Desk Lead,Intake complete; reminder queued
+APT-987,Clinic 02 - Westside,Cardiology,Specialist (MD),Follow-Up Consult,2027-01-08,01:00 PM,Routine,Yes,Confirmed,No,Care Coordinator,Provider slot reserved and insurance verified
+APT-988,Clinic 03 - Northpark,Dermatology,Nurse Practitioner,Skin Screening,2027-01-11,02:30 PM,Routine,Yes,Scheduled,No,Triage Nurse,Intake complete; reminder queued
+APT-989,Clinic 04 - Eastgate,Pediatrics,Pediatrician (MD),Wellness Visit,2027-01-12,04:00 PM,Routine,Yes,Scheduled,No,Billing Coordinator,Intake complete; reminder queued
+APT-990,Clinic 05 - Central,Orthopedics,Physiotherapist,Physical Therapy,2027-01-05,09:00 AM,Urgent,Pending,Escalated,Yes,Triage Nurse,Urgent symptom flag; escalate to Triage Nurse immediately — do not auto-book

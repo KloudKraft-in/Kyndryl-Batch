@@ -1,0 +1,91 @@
+Orch_ID,Store_ID,Domain_Agent,Foundry_Deployment,Foundry_Model_Role,Stock_Status,Pricing_Approval,Escalation_Flag,Notes
+ORC-301,Store 01 - Pune,Inventory Agent,foundry-inv-classifier,Classification & Routing,Healthy,Approved,No,Copilot Studio -> Foundry trace verified
+ORC-302,Store 02 - Mumbai,Pricing Agent,foundry-price-reasoner,Reasoning & Synthesis,Healthy,Approved,No,Copilot Studio -> Foundry trace verified
+ORC-303,Store 03 - Bengaluru,Supply Chain Agent,foundry-supply-router,Classification & Routing,Healthy,Approved,No,Copilot Studio -> Foundry trace verified
+ORC-304,Store 04 - Hyderabad,Support Agent,foundry-support-agent,Reasoning & Synthesis,Healthy,Approved,No,Copilot Studio -> Foundry trace verified
+ORC-305,Store 05 - Chennai,Inventory Agent,foundry-inv-classifier,Classification & Routing,Healthy,Approved,No,Copilot Studio -> Foundry trace verified
+ORC-306,Store 01 - Pune,Pricing Agent,foundry-price-reasoner,Reasoning & Synthesis,Low Stock,Pending,Yes,Requires Pricing Manager approval before promo
+ORC-307,Store 02 - Mumbai,Supply Chain Agent,foundry-supply-router,Classification & Routing,Healthy,Approved,No,Copilot Studio -> Foundry trace verified
+ORC-308,Store 03 - Bengaluru,Support Agent,foundry-support-agent,Reasoning & Synthesis,Healthy,Approved,No,Copilot Studio -> Foundry trace verified
+ORC-309,Store 04 - Hyderabad,Inventory Agent,foundry-inv-classifier,Classification & Routing,Healthy,Approved,No,Copilot Studio -> Foundry trace verified
+ORC-310,Store 05 - Chennai,Pricing Agent,foundry-price-reasoner,Reasoning & Synthesis,Not specified,Pending,Yes,Missing Foundry telemetry snapshot; hold pricing
+ORC-311,Store 01 - Pune,Supply Chain Agent,foundry-supply-router,Classification & Routing,Healthy,Approved,No,Copilot Studio -> Foundry trace verified
+ORC-312,Store 02 - Mumbai,Support Agent,foundry-support-agent,Reasoning & Synthesis,Low Stock,Pending,Yes,Requires Pricing Manager approval before promo
+ORC-313,Store 03 - Bengaluru,Inventory Agent,foundry-inv-classifier,Classification & Routing,Healthy,Approved,No,Copilot Studio -> Foundry trace verified
+ORC-314,Store 04 - Hyderabad,Pricing Agent,foundry-price-reasoner,Reasoning & Synthesis,Healthy,Approved,No,Copilot Studio -> Foundry trace verified
+ORC-315,Store 05 - Chennai,Supply Chain Agent,foundry-supply-router,Classification & Routing,Critical Stockout,Approved,Yes,Escalate to Supply Chain Lead immediately
+ORC-316,Store 01 - Pune,Support Agent,foundry-support-agent,Reasoning & Synthesis,Healthy,Approved,No,Copilot Studio -> Foundry trace verified
+ORC-317,Store 02 - Mumbai,Inventory Agent,foundry-inv-classifier,Classification & Routing,Healthy,Approved,No,Copilot Studio -> Foundry trace verified
+ORC-318,Store 03 - Bengaluru,Pricing Agent,foundry-price-reasoner,Reasoning & Synthesis,Low Stock,Pending,Yes,Requires Pricing Manager approval before promo
+ORC-319,Store 04 - Hyderabad,Supply Chain Agent,foundry-supply-router,Classification & Routing,Healthy,Approved,No,Copilot Studio -> Foundry trace verified
+ORC-320,Store 05 - Chennai,Support Agent,foundry-support-agent,Reasoning & Synthesis,Not specified,Pending,Yes,Missing Foundry telemetry snapshot; hold pricing
+ORC-321,Store 01 - Pune,Inventory Agent,foundry-inv-classifier,Classification & Routing,Healthy,Approved,No,Copilot Studio -> Foundry trace verified
+ORC-322,Store 02 - Mumbai,Pricing Agent,foundry-price-reasoner,Reasoning & Synthesis,Healthy,Approved,No,Copilot Studio -> Foundry trace verified
+ORC-323,Store 03 - Bengaluru,Supply Chain Agent,foundry-supply-router,Classification & Routing,Healthy,Approved,No,Copilot Studio -> Foundry trace verified
+ORC-324,Store 04 - Hyderabad,Support Agent,foundry-support-agent,Reasoning & Synthesis,Low Stock,Pending,Yes,Requires Pricing Manager approval before promo
+ORC-325,Store 05 - Chennai,Inventory Agent,foundry-inv-classifier,Classification & Routing,Healthy,Approved,No,Copilot Studio -> Foundry trace verified
+ORC-326,Store 01 - Pune,Pricing Agent,foundry-price-reasoner,Reasoning & Synthesis,Healthy,Approved,No,Copilot Studio -> Foundry trace verified
+ORC-327,Store 02 - Mumbai,Supply Chain Agent,foundry-supply-router,Classification & Routing,Healthy,Approved,No,Copilot Studio -> Foundry trace verified
+ORC-328,Store 03 - Bengaluru,Support Agent,foundry-support-agent,Reasoning & Synthesis,Healthy,Approved,No,Copilot Studio -> Foundry trace verified
+ORC-329,Store 04 - Hyderabad,Inventory Agent,foundry-inv-classifier,Classification & Routing,Healthy,Approved,No,Copilot Studio -> Foundry trace verified
+ORC-330,Store 05 - Chennai,Pricing Agent,foundry-price-reasoner,Reasoning & Synthesis,Critical Stockout,Approved,Yes,Escalate to Supply Chain Lead immediately
+ORC-331,Store 01 - Pune,Supply Chain Agent,foundry-supply-router,Classification & Routing,Healthy,Approved,No,Copilot Studio -> Foundry trace verified
+ORC-332,Store 02 - Mumbai,Support Agent,foundry-support-agent,Reasoning & Synthesis,Healthy,Approved,No,Copilot Studio -> Foundry trace verified
+ORC-333,Store 03 - Bengaluru,Inventory Agent,foundry-inv-classifier,Classification & Routing,Healthy,Approved,No,Copilot Studio -> Foundry trace verified
+ORC-334,Store 04 - Hyderabad,Pricing Agent,foundry-price-reasoner,Reasoning & Synthesis,Healthy,Approved,No,Copilot Studio -> Foundry trace verified
+ORC-335,Store 05 - Chennai,Supply Chain Agent,foundry-supply-router,Classification & Routing,Healthy,Approved,No,Copilot Studio -> Foundry trace verified
+ORC-336,Store 01 - Pune,Support Agent,foundry-support-agent,Reasoning & Synthesis,Low Stock,Pending,Yes,Requires Pricing Manager approval before promo
+ORC-337,Store 02 - Mumbai,Inventory Agent,foundry-inv-classifier,Classification & Routing,Healthy,Approved,No,Copilot Studio -> Foundry trace verified
+ORC-338,Store 03 - Bengaluru,Pricing Agent,foundry-price-reasoner,Reasoning & Synthesis,Healthy,Approved,No,Copilot Studio -> Foundry trace verified
+ORC-339,Store 04 - Hyderabad,Supply Chain Agent,foundry-supply-router,Classification & Routing,Healthy,Approved,No,Copilot Studio -> Foundry trace verified
+ORC-340,Store 05 - Chennai,Support Agent,foundry-support-agent,Reasoning & Synthesis,Not specified,Pending,Yes,Missing Foundry telemetry snapshot; hold pricing
+ORC-341,Store 01 - Pune,Inventory Agent,foundry-inv-classifier,Classification & Routing,Healthy,Approved,No,Copilot Studio -> Foundry trace verified
+ORC-342,Store 02 - Mumbai,Pricing Agent,foundry-price-reasoner,Reasoning & Synthesis,Low Stock,Pending,Yes,Requires Pricing Manager approval before promo
+ORC-343,Store 03 - Bengaluru,Supply Chain Agent,foundry-supply-router,Classification & Routing,Healthy,Approved,No,Copilot Studio -> Foundry trace verified
+ORC-344,Store 04 - Hyderabad,Support Agent,foundry-support-agent,Reasoning & Synthesis,Healthy,Approved,No,Copilot Studio -> Foundry trace verified
+ORC-345,Store 05 - Chennai,Inventory Agent,foundry-inv-classifier,Classification & Routing,Critical Stockout,Approved,Yes,Escalate to Supply Chain Lead immediately
+ORC-346,Store 01 - Pune,Pricing Agent,foundry-price-reasoner,Reasoning & Synthesis,Healthy,Approved,No,Copilot Studio -> Foundry trace verified
+ORC-347,Store 02 - Mumbai,Supply Chain Agent,foundry-supply-router,Classification & Routing,Healthy,Approved,No,Copilot Studio -> Foundry trace verified
+ORC-348,Store 03 - Bengaluru,Support Agent,foundry-support-agent,Reasoning & Synthesis,Low Stock,Pending,Yes,Requires Pricing Manager approval before promo
+ORC-349,Store 04 - Hyderabad,Inventory Agent,foundry-inv-classifier,Classification & Routing,Healthy,Approved,No,Copilot Studio -> Foundry trace verified
+ORC-350,Store 05 - Chennai,Pricing Agent,foundry-price-reasoner,Reasoning & Synthesis,Not specified,Pending,Yes,Missing Foundry telemetry snapshot; hold pricing
+ORC-351,Store 01 - Pune,Supply Chain Agent,foundry-supply-router,Classification & Routing,Healthy,Approved,No,Copilot Studio -> Foundry trace verified
+ORC-352,Store 02 - Mumbai,Support Agent,foundry-support-agent,Reasoning & Synthesis,Healthy,Approved,No,Copilot Studio -> Foundry trace verified
+ORC-353,Store 03 - Bengaluru,Inventory Agent,foundry-inv-classifier,Classification & Routing,Healthy,Approved,No,Copilot Studio -> Foundry trace verified
+ORC-354,Store 04 - Hyderabad,Pricing Agent,foundry-price-reasoner,Reasoning & Synthesis,Low Stock,Pending,Yes,Requires Pricing Manager approval before promo
+ORC-355,Store 05 - Chennai,Supply Chain Agent,foundry-supply-router,Classification & Routing,Healthy,Approved,No,Copilot Studio -> Foundry trace verified
+ORC-356,Store 01 - Pune,Support Agent,foundry-support-agent,Reasoning & Synthesis,Healthy,Approved,No,Copilot Studio -> Foundry trace verified
+ORC-357,Store 02 - Mumbai,Inventory Agent,foundry-inv-classifier,Classification & Routing,Healthy,Approved,No,Copilot Studio -> Foundry trace verified
+ORC-358,Store 03 - Bengaluru,Pricing Agent,foundry-price-reasoner,Reasoning & Synthesis,Healthy,Approved,No,Copilot Studio -> Foundry trace verified
+ORC-359,Store 04 - Hyderabad,Supply Chain Agent,foundry-supply-router,Classification & Routing,Healthy,Approved,No,Copilot Studio -> Foundry trace verified
+ORC-360,Store 05 - Chennai,Support Agent,foundry-support-agent,Reasoning & Synthesis,Critical Stockout,Approved,Yes,Escalate to Supply Chain Lead immediately
+ORC-361,Store 01 - Pune,Inventory Agent,foundry-inv-classifier,Classification & Routing,Healthy,Approved,No,Copilot Studio -> Foundry trace verified
+ORC-362,Store 02 - Mumbai,Pricing Agent,foundry-price-reasoner,Reasoning & Synthesis,Healthy,Approved,No,Copilot Studio -> Foundry trace verified
+ORC-363,Store 03 - Bengaluru,Supply Chain Agent,foundry-supply-router,Classification & Routing,Healthy,Approved,No,Copilot Studio -> Foundry trace verified
+ORC-364,Store 04 - Hyderabad,Support Agent,foundry-support-agent,Reasoning & Synthesis,Healthy,Approved,No,Copilot Studio -> Foundry trace verified
+ORC-365,Store 05 - Chennai,Inventory Agent,foundry-inv-classifier,Classification & Routing,Healthy,Approved,No,Copilot Studio -> Foundry trace verified
+ORC-366,Store 01 - Pune,Pricing Agent,foundry-price-reasoner,Reasoning & Synthesis,Low Stock,Pending,Yes,Requires Pricing Manager approval before promo
+ORC-367,Store 02 - Mumbai,Supply Chain Agent,foundry-supply-router,Classification & Routing,Healthy,Approved,No,Copilot Studio -> Foundry trace verified
+ORC-368,Store 03 - Bengaluru,Support Agent,foundry-support-agent,Reasoning & Synthesis,Healthy,Approved,No,Copilot Studio -> Foundry trace verified
+ORC-369,Store 04 - Hyderabad,Inventory Agent,foundry-inv-classifier,Classification & Routing,Healthy,Approved,No,Copilot Studio -> Foundry trace verified
+ORC-370,Store 05 - Chennai,Pricing Agent,foundry-price-reasoner,Reasoning & Synthesis,Not specified,Pending,Yes,Missing Foundry telemetry snapshot; hold pricing
+ORC-371,Store 01 - Pune,Supply Chain Agent,foundry-supply-router,Classification & Routing,Healthy,Approved,No,Copilot Studio -> Foundry trace verified
+ORC-372,Store 02 - Mumbai,Support Agent,foundry-support-agent,Reasoning & Synthesis,Low Stock,Pending,Yes,Requires Pricing Manager approval before promo
+ORC-373,Store 03 - Bengaluru,Inventory Agent,foundry-inv-classifier,Classification & Routing,Healthy,Approved,No,Copilot Studio -> Foundry trace verified
+ORC-374,Store 04 - Hyderabad,Pricing Agent,foundry-price-reasoner,Reasoning & Synthesis,Healthy,Approved,No,Copilot Studio -> Foundry trace verified
+ORC-375,Store 05 - Chennai,Supply Chain Agent,foundry-supply-router,Classification & Routing,Critical Stockout,Approved,Yes,Escalate to Supply Chain Lead immediately
+ORC-376,Store 01 - Pune,Support Agent,foundry-support-agent,Reasoning & Synthesis,Healthy,Approved,No,Copilot Studio -> Foundry trace verified
+ORC-377,Store 02 - Mumbai,Inventory Agent,foundry-inv-classifier,Classification & Routing,Healthy,Approved,No,Copilot Studio -> Foundry trace verified
+ORC-378,Store 03 - Bengaluru,Pricing Agent,foundry-price-reasoner,Reasoning & Synthesis,Low Stock,Pending,Yes,Requires Pricing Manager approval before promo
+ORC-379,Store 04 - Hyderabad,Supply Chain Agent,foundry-supply-router,Classification & Routing,Healthy,Approved,No,Copilot Studio -> Foundry trace verified
+ORC-380,Store 05 - Chennai,Support Agent,foundry-support-agent,Reasoning & Synthesis,Not specified,Pending,Yes,Missing Foundry telemetry snapshot; hold pricing
+ORC-381,Store 01 - Pune,Inventory Agent,foundry-inv-classifier,Classification & Routing,Healthy,Approved,No,Copilot Studio -> Foundry trace verified
+ORC-382,Store 02 - Mumbai,Pricing Agent,foundry-price-reasoner,Reasoning & Synthesis,Healthy,Approved,No,Copilot Studio -> Foundry trace verified
+ORC-383,Store 03 - Bengaluru,Supply Chain Agent,foundry-supply-router,Classification & Routing,Healthy,Approved,No,Copilot Studio -> Foundry trace verified
+ORC-384,Store 04 - Hyderabad,Support Agent,foundry-support-agent,Reasoning & Synthesis,Low Stock,Pending,Yes,Requires Pricing Manager approval before promo
+ORC-385,Store 05 - Chennai,Inventory Agent,foundry-inv-classifier,Classification & Routing,Healthy,Approved,No,Copilot Studio -> Foundry trace verified
+ORC-386,Store 01 - Pune,Pricing Agent,foundry-price-reasoner,Reasoning & Synthesis,Healthy,Approved,No,Copilot Studio -> Foundry trace verified
+ORC-387,Store 02 - Mumbai,Supply Chain Agent,foundry-supply-router,Classification & Routing,Healthy,Approved,No,Copilot Studio -> Foundry trace verified
+ORC-388,Store 03 - Bengaluru,Support Agent,foundry-support-agent,Reasoning & Synthesis,Healthy,Approved,No,Copilot Studio -> Foundry trace verified
+ORC-389,Store 04 - Hyderabad,Inventory Agent,foundry-inv-classifier,Classification & Routing,Healthy,Approved,No,Copilot Studio -> Foundry trace verified
+ORC-390,Store 05 - Chennai,Pricing Agent,foundry-price-reasoner,Reasoning & Synthesis,Critical Stockout,Approved,Yes,Escalate to Supply Chain Lead immediately

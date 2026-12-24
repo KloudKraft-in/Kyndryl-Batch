@@ -1,0 +1,6 @@
+{
+  "orchestrator": "Campus Concierge Orchestrator",
+  "sub_agents": ["Admissions Agent", "Registrar Agent", "Campus IT Agent", "Housing Agent"],
+  "fallback_policy": "Escalate to Campus Duty Officer when Escalation_Flag == Yes or Priority == Critical",
+  "simulation_only": true
+}

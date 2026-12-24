@@ -1,0 +1,7 @@
+{
+  "orchestrator": "Zava Retail Supervisor",
+  "platforms": ["Copilot Studio", "Microsoft Foundry"],
+  "foundry_tier": "serverless-consumption",
+  "teardown_after_validation": true,
+  "simulation_only": true
+}

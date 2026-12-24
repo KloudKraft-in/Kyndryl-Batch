@@ -1,0 +1,7 @@
+{
+  "agent_name": "Meridian Patient Appointment Agent",
+  "workflow_stages": ["Intake", "Triage Gate", "Insurance Pre-Check", "Slot Booking", "Confirmation & Reminders"],
+  "escalation_policy": "Route to Triage Nurse when Urgency_Level == Urgent or Escalation_Flag == Yes",
+  "privacy_mode": "zero-pii-synthetic-only",
+  "simulation_only": true
+}

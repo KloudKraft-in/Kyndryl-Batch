@@ -1,0 +1,8 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/teams/v1.17/MicrosoftTeams.schema.json",
+  "manifestVersion": "1.17",
+  "id": "00000000-0000-0000-0000-000000000000",
+  "version": "1.0.0",
+  "name": {"short": "Zava PM Assistant", "full": "Zava Retail Project Management Assistant"},
+  "description": {"short": "Simulated PM assistant template", "full": "Simulated lab manifest for validation only."}
+}

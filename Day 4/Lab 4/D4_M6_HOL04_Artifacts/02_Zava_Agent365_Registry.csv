@@ -1,0 +1,91 @@
+Agent_ID,Agent_Name,Environment,Owner_Role,DLP_Status,RBAC_Scope,Telemetry_State,Risk_Level,Governance_Action,Notes
+AGT-401,Zava Planner Agent #1,Prod - Retail,Ops Lead,Compliant,Least-privilege,Active,Low,Approved - Monitor,Baseline governance checks passing
+AGT-402,Zava Learning Agent #2,Sandbox - Labs,Ops Lead,Compliant,Least-privilege,Active,Low,Approved - Monitor,Baseline governance checks passing
+AGT-403,Zava Marketing Ops Agent #3,UAT - Finance,Ops Lead,Compliant,Least-privilege,Active,Low,Approved - Monitor,Baseline governance checks passing
+AGT-404,Zava Store Ops Agent #4,Prod - HR,Ops Lead,Compliant,Least-privilege,Active,Low,Approved - Monitor,Baseline governance checks passing
+AGT-405,Zava Repair Agent #5,Dev - IT,Ops Lead,Compliant,Least-privilege,Active,Low,Approved - Monitor,Baseline governance checks passing
+AGT-406,Zava Hiring Ops Agent #6,Prod - Retail,Security Lead,Compliant,Over-privileged,Active,Medium,Reduce RBAC Scope,Enforce least-privilege read access
+AGT-407,Zava KB Search Agent #7,Sandbox - Labs,Ops Lead,Compliant,Least-privilege,Active,Low,Approved - Monitor,Baseline governance checks passing
+AGT-408,Zava Shadow Bot #8,UAT - Finance,Ops Lead,Compliant,Least-privilege,Active,Low,Approved - Monitor,Baseline governance checks passing
+AGT-409,Zava Planner Agent #9,Prod - HR,Ops Lead,Compliant,Least-privilege,Active,Low,Approved - Monitor,Baseline governance checks passing
+AGT-410,Zava Learning Agent #10,Dev - IT,IT Admin,Needs check,Standard,Not specified,High,Review Pending,Missing Agent 365 telemetry heartbeat
+AGT-411,Zava Marketing Ops Agent #11,Prod - Retail,Ops Lead,Compliant,Least-privilege,Active,Low,Approved - Monitor,Baseline governance checks passing
+AGT-412,Zava Store Ops Agent #12,Sandbox - Labs,Security Lead,Compliant,Over-privileged,Active,Medium,Reduce RBAC Scope,Enforce least-privilege read access
+AGT-413,Zava Repair Agent #13,UAT - Finance,Ops Lead,Compliant,Least-privilege,Active,Low,Approved - Monitor,Baseline governance checks passing
+AGT-414,Zava Hiring Ops Agent #14,Prod - HR,Ops Lead,Compliant,Least-privilege,Active,Low,Approved - Monitor,Baseline governance checks passing
+AGT-415,Zava KB Search Agent #15,Dev - IT,Unassigned,Non-compliant,Over-privileged,No logs,Critical,Quarantine Hold,Shadow agent detected; block external connectors
+AGT-416,Zava Shadow Bot #16,Prod - Retail,Ops Lead,Compliant,Least-privilege,Active,Low,Approved - Monitor,Baseline governance checks passing
+AGT-417,Zava Planner Agent #17,Sandbox - Labs,Ops Lead,Compliant,Least-privilege,Active,Low,Approved - Monitor,Baseline governance checks passing
+AGT-418,Zava Learning Agent #18,UAT - Finance,Security Lead,Compliant,Over-privileged,Active,Medium,Reduce RBAC Scope,Enforce least-privilege read access
+AGT-419,Zava Marketing Ops Agent #19,Prod - HR,Ops Lead,Compliant,Least-privilege,Active,Low,Approved - Monitor,Baseline governance checks passing
+AGT-420,Zava Store Ops Agent #20,Dev - IT,IT Admin,Needs check,Standard,Not specified,High,Review Pending,Missing Agent 365 telemetry heartbeat
+AGT-421,Zava Repair Agent #21,Prod - Retail,Ops Lead,Compliant,Least-privilege,Active,Low,Approved - Monitor,Baseline governance checks passing
+AGT-422,Zava Hiring Ops Agent #22,Sandbox - Labs,Ops Lead,Compliant,Least-privilege,Active,Low,Approved - Monitor,Baseline governance checks passing
+AGT-423,Zava KB Search Agent #23,UAT - Finance,Ops Lead,Compliant,Least-privilege,Active,Low,Approved - Monitor,Baseline governance checks passing
+AGT-424,Zava Shadow Bot #24,Prod - HR,Security Lead,Compliant,Over-privileged,Active,Medium,Reduce RBAC Scope,Enforce least-privilege read access
+AGT-425,Zava Planner Agent #25,Dev - IT,Ops Lead,Compliant,Least-privilege,Active,Low,Approved - Monitor,Baseline governance checks passing
+AGT-426,Zava Learning Agent #26,Prod - Retail,Ops Lead,Compliant,Least-privilege,Active,Low,Approved - Monitor,Baseline governance checks passing
+AGT-427,Zava Marketing Ops Agent #27,Sandbox - Labs,Ops Lead,Compliant,Least-privilege,Active,Low,Approved - Monitor,Baseline governance checks passing
+AGT-428,Zava Store Ops Agent #28,UAT - Finance,Ops Lead,Compliant,Least-privilege,Active,Low,Approved - Monitor,Baseline governance checks passing
+AGT-429,Zava Repair Agent #29,Prod - HR,Ops Lead,Compliant,Least-privilege,Active,Low,Approved - Monitor,Baseline governance checks passing
+AGT-430,Zava Hiring Ops Agent #30,Dev - IT,Unassigned,Non-compliant,Over-privileged,No logs,Critical,Quarantine Hold,Shadow agent detected; block external connectors
+AGT-431,Zava KB Search Agent #31,Prod - Retail,Ops Lead,Compliant,Least-privilege,Active,Low,Approved - Monitor,Baseline governance checks passing
+AGT-432,Zava Shadow Bot #32,Sandbox - Labs,Ops Lead,Compliant,Least-privilege,Active,Low,Approved - Monitor,Baseline governance checks passing
+AGT-433,Zava Planner Agent #33,UAT - Finance,Ops Lead,Compliant,Least-privilege,Active,Low,Approved - Monitor,Baseline governance checks passing
+AGT-434,Zava Learning Agent #34,Prod - HR,Ops Lead,Compliant,Least-privilege,Active,Low,Approved - Monitor,Baseline governance checks passing
+AGT-435,Zava Marketing Ops Agent #35,Dev - IT,Ops Lead,Compliant,Least-privilege,Active,Low,Approved - Monitor,Baseline governance checks passing
+AGT-436,Zava Store Ops Agent #36,Prod - Retail,Security Lead,Compliant,Over-privileged,Active,Medium,Reduce RBAC Scope,Enforce least-privilege read access
+AGT-437,Zava Repair Agent #37,Sandbox - Labs,Ops Lead,Compliant,Least-privilege,Active,Low,Approved - Monitor,Baseline governance checks passing
+AGT-438,Zava Hiring Ops Agent #38,UAT - Finance,Ops Lead,Compliant,Least-privilege,Active,Low,Approved - Monitor,Baseline governance checks passing
+AGT-439,Zava KB Search Agent #39,Prod - HR,Ops Lead,Compliant,Least-privilege,Active,Low,Approved - Monitor,Baseline governance checks passing
+AGT-440,Zava Shadow Bot #40,Dev - IT,IT Admin,Needs check,Standard,Not specified,High,Review Pending,Missing Agent 365 telemetry heartbeat
+AGT-441,Zava Planner Agent #41,Prod - Retail,Ops Lead,Compliant,Least-privilege,Active,Low,Approved - Monitor,Baseline governance checks passing
+AGT-442,Zava Learning Agent #42,Sandbox - Labs,Security Lead,Compliant,Over-privileged,Active,Medium,Reduce RBAC Scope,Enforce least-privilege read access
+AGT-443,Zava Marketing Ops Agent #43,UAT - Finance,Ops Lead,Compliant,Least-privilege,Active,Low,Approved - Monitor,Baseline governance checks passing
+AGT-444,Zava Store Ops Agent #44,Prod - HR,Ops Lead,Compliant,Least-privilege,Active,Low,Approved - Monitor,Baseline governance checks passing
+AGT-445,Zava Repair Agent #45,Dev - IT,Unassigned,Non-compliant,Over-privileged,No logs,Critical,Quarantine Hold,Shadow agent detected; block external connectors
+AGT-446,Zava Hiring Ops Agent #46,Prod - Retail,Ops Lead,Compliant,Least-privilege,Active,Low,Approved - Monitor,Baseline governance checks passing
+AGT-447,Zava KB Search Agent #47,Sandbox - Labs,Ops Lead,Compliant,Least-privilege,Active,Low,Approved - Monitor,Baseline governance checks passing
+AGT-448,Zava Shadow Bot #48,UAT - Finance,Security Lead,Compliant,Over-privileged,Active,Medium,Reduce RBAC Scope,Enforce least-privilege read access
+AGT-449,Zava Planner Agent #49,Prod - HR,Ops Lead,Compliant,Least-privilege,Active,Low,Approved - Monitor,Baseline governance checks passing
+AGT-450,Zava Learning Agent #50,Dev - IT,IT Admin,Needs check,Standard,Not specified,High,Review Pending,Missing Agent 365 telemetry heartbeat
+AGT-451,Zava Marketing Ops Agent #51,Prod - Retail,Ops Lead,Compliant,Least-privilege,Active,Low,Approved - Monitor,Baseline governance checks passing
+AGT-452,Zava Store Ops Agent #52,Sandbox - Labs,Ops Lead,Compliant,Least-privilege,Active,Low,Approved - Monitor,Baseline governance checks passing
+AGT-453,Zava Repair Agent #53,UAT - Finance,Ops Lead,Compliant,Least-privilege,Active,Low,Approved - Monitor,Baseline governance checks passing
+AGT-454,Zava Hiring Ops Agent #54,Prod - HR,Security Lead,Compliant,Over-privileged,Active,Medium,Reduce RBAC Scope,Enforce least-privilege read access
+AGT-455,Zava KB Search Agent #55,Dev - IT,Ops Lead,Compliant,Least-privilege,Active,Low,Approved - Monitor,Baseline governance checks passing
+AGT-456,Zava Shadow Bot #56,Prod - Retail,Ops Lead,Compliant,Least-privilege,Active,Low,Approved - Monitor,Baseline governance checks passing
+AGT-457,Zava Planner Agent #57,Sandbox - Labs,Ops Lead,Compliant,Least-privilege,Active,Low,Approved - Monitor,Baseline governance checks passing
+AGT-458,Zava Learning Agent #58,UAT - Finance,Ops Lead,Compliant,Least-privilege,Active,Low,Approved - Monitor,Baseline governance checks passing
+AGT-459,Zava Marketing Ops Agent #59,Prod - HR,Ops Lead,Compliant,Least-privilege,Active,Low,Approved - Monitor,Baseline governance checks passing
+AGT-460,Zava Store Ops Agent #60,Dev - IT,Unassigned,Non-compliant,Over-privileged,No logs,Critical,Quarantine Hold,Shadow agent detected; block external connectors
+AGT-461,Zava Repair Agent #61,Prod - Retail,Ops Lead,Compliant,Least-privilege,Active,Low,Approved - Monitor,Baseline governance checks passing
+AGT-462,Zava Hiring Ops Agent #62,Sandbox - Labs,Ops Lead,Compliant,Least-privilege,Active,Low,Approved - Monitor,Baseline governance checks passing
+AGT-463,Zava KB Search Agent #63,UAT - Finance,Ops Lead,Compliant,Least-privilege,Active,Low,Approved - Monitor,Baseline governance checks passing
+AGT-464,Zava Shadow Bot #64,Prod - HR,Ops Lead,Compliant,Least-privilege,Active,Low,Approved - Monitor,Baseline governance checks passing
+AGT-465,Zava Planner Agent #65,Dev - IT,Ops Lead,Compliant,Least-privilege,Active,Low,Approved - Monitor,Baseline governance checks passing
+AGT-466,Zava Learning Agent #66,Prod - Retail,Security Lead,Compliant,Over-privileged,Active,Medium,Reduce RBAC Scope,Enforce least-privilege read access
+AGT-467,Zava Marketing Ops Agent #67,Sandbox - Labs,Ops Lead,Compliant,Least-privilege,Active,Low,Approved - Monitor,Baseline governance checks passing
+AGT-468,Zava Store Ops Agent #68,UAT - Finance,Ops Lead,Compliant,Least-privilege,Active,Low,Approved - Monitor,Baseline governance checks passing
+AGT-469,Zava Repair Agent #69,Prod - HR,Ops Lead,Compliant,Least-privilege,Active,Low,Approved - Monitor,Baseline governance checks passing
+AGT-470,Zava Hiring Ops Agent #70,Dev - IT,IT Admin,Needs check,Standard,Not specified,High,Review Pending,Missing Agent 365 telemetry heartbeat
+AGT-471,Zava KB Search Agent #71,Prod - Retail,Ops Lead,Compliant,Least-privilege,Active,Low,Approved - Monitor,Baseline governance checks passing
+AGT-472,Zava Shadow Bot #72,Sandbox - Labs,Security Lead,Compliant,Over-privileged,Active,Medium,Reduce RBAC Scope,Enforce least-privilege read access
+AGT-473,Zava Planner Agent #73,UAT - Finance,Ops Lead,Compliant,Least-privilege,Active,Low,Approved - Monitor,Baseline governance checks passing
+AGT-474,Zava Learning Agent #74,Prod - HR,Ops Lead,Compliant,Least-privilege,Active,Low,Approved - Monitor,Baseline governance checks passing
+AGT-475,Zava Marketing Ops Agent #75,Dev - IT,Unassigned,Non-compliant,Over-privileged,No logs,Critical,Quarantine Hold,Shadow agent detected; block external connectors
+AGT-476,Zava Store Ops Agent #76,Prod - Retail,Ops Lead,Compliant,Least-privilege,Active,Low,Approved - Monitor,Baseline governance checks passing
+AGT-477,Zava Repair Agent #77,Sandbox - Labs,Ops Lead,Compliant,Least-privilege,Active,Low,Approved - Monitor,Baseline governance checks passing
+AGT-478,Zava Hiring Ops Agent #78,UAT - Finance,Security Lead,Compliant,Over-privileged,Active,Medium,Reduce RBAC Scope,Enforce least-privilege read access
+AGT-479,Zava KB Search Agent #79,Prod - HR,Ops Lead,Compliant,Least-privilege,Active,Low,Approved - Monitor,Baseline governance checks passing
+AGT-480,Zava Shadow Bot #80,Dev - IT,IT Admin,Needs check,Standard,Not specified,High,Review Pending,Missing Agent 365 telemetry heartbeat
+AGT-481,Zava Planner Agent #81,Prod - Retail,Ops Lead,Compliant,Least-privilege,Active,Low,Approved - Monitor,Baseline governance checks passing
+AGT-482,Zava Learning Agent #82,Sandbox - Labs,Ops Lead,Compliant,Least-privilege,Active,Low,Approved - Monitor,Baseline governance checks passing
+AGT-483,Zava Marketing Ops Agent #83,UAT - Finance,Ops Lead,Compliant,Least-privilege,Active,Low,Approved - Monitor,Baseline governance checks passing
+AGT-484,Zava Store Ops Agent #84,Prod - HR,Security Lead,Compliant,Over-privileged,Active,Medium,Reduce RBAC Scope,Enforce least-privilege read access
+AGT-485,Zava Repair Agent #85,Dev - IT,Ops Lead,Compliant,Least-privilege,Active,Low,Approved - Monitor,Baseline governance checks passing
+AGT-486,Zava Hiring Ops Agent #86,Prod - Retail,Ops Lead,Compliant,Least-privilege,Active,Low,Approved - Monitor,Baseline governance checks passing
+AGT-487,Zava KB Search Agent #87,Sandbox - Labs,Ops Lead,Compliant,Least-privilege,Active,Low,Approved - Monitor,Baseline governance checks passing
+AGT-488,Zava Shadow Bot #88,UAT - Finance,Ops Lead,Compliant,Least-privilege,Active,Low,Approved - Monitor,Baseline governance checks passing
+AGT-489,Zava Planner Agent #89,Prod - HR,Ops Lead,Compliant,Least-privilege,Active,Low,Approved - Monitor,Baseline governance checks passing
+AGT-490,Zava Learning Agent #90,Dev - IT,Unassigned,Non-compliant,Over-privileged,No logs,Critical,Quarantine Hold,Shadow agent detected; block external connectors
