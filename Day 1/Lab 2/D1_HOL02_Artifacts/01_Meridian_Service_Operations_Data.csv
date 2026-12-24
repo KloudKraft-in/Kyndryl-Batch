@@ -1,0 +1,91 @@
+Case_ID,Created_Date,Region,Service_Area,Contact_Channel,Priority,Case_Status,First_Response_Hours,Resolution_Hours,Customer_Contacts,Team_Handoffs,Status_Update_Sent,Next_Update_Expectation_Shared,Customer_Satisfaction_1_to_5,Reopened
+MRD-1001,2026-09-01,EMEA,Technical Support,Web Portal,Medium,Open,5.1,43.1,2,2,Yes,No,4,No
+MRD-1002,2026-09-02,APAC,Account Access,Phone,High,Pending Customer,7.9,65.0,3,3,Yes,No,3,Yes
+MRD-1003,2026-09-03,LATAM,Order Status,Live Chat,Critical,Escalated,6.3,36.5,4,0,No,No,2,Yes
+MRD-1004,2026-09-04,North America,Escalations,Email,Low,Resolved,9.2,58.3,5,1,Yes,Yes,2,Yes
+MRD-1005,2026-10-05,EMEA,Billing,Web Portal,Medium,Open,4.7,36.7,1,2,Yes,No,4,No
+MRD-1006,2026-10-06,APAC,Technical Support,Phone,High,Pending Customer,6.8,56.5,2,3,Yes,No,3,Yes
+MRD-1007,2026-10-07,LATAM,Account Access,Live Chat,Critical,Escalated,5.8,33.2,3,0,Yes,Yes,4,No
+MRD-1008,2026-10-08,North America,Order Status,Email,Low,Resolved,7.3,50.4,4,1,Yes,Yes,3,Yes
+MRD-1009,2026-11-09,EMEA,Escalations,Web Portal,Medium,Open,9.3,70.0,5,2,No,No,1,Yes
+MRD-1010,2026-11-10,APAC,Billing,Phone,High,Pending Customer,5.0,48.6,1,3,Yes,No,4,Yes
+MRD-1011,2026-11-11,LATAM,Technical Support,Live Chat,Critical,Escalated,4.3,26.1,2,0,Yes,Yes,4,No
+MRD-1012,2026-11-12,North America,Account Access,Email,Low,Resolved,5.8,38.8,3,1,No,No,3,No
+MRD-1013,2026-09-13,EMEA,Order Status,Web Portal,Medium,Open,9.2,64.5,4,2,Yes,No,2,Yes
+MRD-1014,2026-09-14,APAC,Escalations,Phone,High,Pending Customer,11.1,82.6,5,3,Yes,No,2,Yes
+MRD-1015,2026-09-15,LATAM,Billing,Live Chat,Critical,Escalated,2.7,12.0,1,0,Yes,Yes,5,No
+MRD-1016,2026-09-16,North America,Technical Support,Email,Low,Resolved,4.6,34.2,2,1,Yes,Yes,4,No
+MRD-1017,2026-10-17,EMEA,Account Access,Web Portal,Medium,Open,6.7,50.8,3,2,Yes,No,3,No
+MRD-1018,2026-10-18,APAC,Order Status,Phone,High,Pending Customer,9.8,71.8,4,3,No,No,1,Yes
+MRD-1019,2026-10-19,LATAM,Escalations,Live Chat,Critical,Escalated,8.4,43.1,5,0,Yes,Yes,3,Yes
+MRD-1020,2026-10-20,North America,Billing,Email,Low,Resolved,3.8,24.9,1,1,Yes,Yes,4,No
+MRD-1021,2026-11-21,EMEA,Technical Support,Web Portal,Medium,Open,5.5,42.5,2,2,Yes,No,4,No
+MRD-1022,2026-11-22,APAC,Account Access,Phone,High,Pending Customer,8.0,61.5,3,3,Yes,No,3,Yes
+MRD-1023,2026-11-23,LATAM,Order Status,Live Chat,Critical,Escalated,6.3,39.4,4,0,Yes,Yes,3,Yes
+MRD-1024,2026-11-24,North America,Escalations,Email,Low,Resolved,9.4,58.9,5,1,No,No,2,Yes
+MRD-1025,2026-09-25,EMEA,Billing,Web Portal,Medium,Open,4.2,39.9,1,2,Yes,No,4,No
+MRD-1026,2026-09-26,APAC,Technical Support,Phone,High,Pending Customer,6.1,52.3,2,3,Yes,No,3,Yes
+MRD-1027,2026-09-27,LATAM,Account Access,Live Chat,Critical,Escalated,6.1,32.4,3,0,No,No,3,No
+MRD-1028,2026-09-28,North America,Order Status,Email,Low,Resolved,7.7,45.0,4,1,Yes,Yes,3,Yes
+MRD-1029,2026-10-01,EMEA,Escalations,Web Portal,Medium,Open,9.4,63.2,5,2,Yes,No,2,Yes
+MRD-1030,2026-10-02,APAC,Billing,Phone,High,Pending Customer,4.4,46.9,1,3,Yes,No,4,Yes
+MRD-1031,2026-10-03,LATAM,Technical Support,Live Chat,Critical,Escalated,4.6,20.6,2,0,Yes,Yes,4,No
+MRD-1032,2026-10-04,North America,Account Access,Email,Low,Resolved,6.4,41.6,3,1,Yes,Yes,3,No
+MRD-1033,2026-11-05,EMEA,Order Status,Web Portal,Medium,Open,8.4,56.7,4,2,No,No,2,Yes
+MRD-1034,2026-11-06,APAC,Escalations,Phone,High,Pending Customer,11.2,79.0,5,3,Yes,No,2,Yes
+MRD-1035,2026-11-07,LATAM,Billing,Live Chat,Critical,Escalated,2.6,15.8,1,0,Yes,Yes,5,No
+MRD-1036,2026-11-08,North America,Technical Support,Email,Low,Resolved,5.5,39.4,2,1,No,No,3,No
+MRD-1037,2026-09-09,EMEA,Account Access,Web Portal,Medium,Open,7.1,52.2,3,2,Yes,No,3,No
+MRD-1038,2026-09-10,APAC,Order Status,Phone,High,Pending Customer,9.5,67.6,4,3,Yes,No,2,Yes
+MRD-1039,2026-09-11,LATAM,Escalations,Live Chat,Critical,Escalated,8.7,48.2,5,0,No,No,2,Yes
+MRD-1040,2026-09-12,North America,Billing,Email,Low,Resolved,3.4,29.7,1,1,Yes,Yes,4,No
+MRD-1041,2026-10-13,EMEA,Technical Support,Web Portal,Medium,Open,5.5,41.4,2,2,Yes,No,4,No
+MRD-1042,2026-10-14,APAC,Account Access,Phone,High,Pending Customer,7.5,56.3,3,3,No,No,2,Yes
+MRD-1043,2026-10-15,LATAM,Order Status,Live Chat,Critical,Escalated,7.1,41.1,4,0,Yes,Yes,3,Yes
+MRD-1044,2026-10-16,North America,Escalations,Email,Low,Resolved,9.0,57.7,5,1,Yes,Yes,2,Yes
+MRD-1045,2026-11-17,EMEA,Billing,Web Portal,Medium,Open,4.2,39.9,1,2,Yes,No,4,No
+MRD-1046,2026-11-18,APAC,Technical Support,Phone,High,Pending Customer,6.1,53.0,2,3,Yes,No,3,Yes
+MRD-1047,2026-11-19,LATAM,Account Access,Live Chat,Critical,Escalated,5.5,35.3,3,0,Yes,Yes,4,No
+MRD-1048,2026-11-20,North America,Order Status,Email,Low,Resolved,8.1,50.7,4,1,No,No,2,Yes
+MRD-1049,2026-09-21,EMEA,Escalations,Web Portal,Medium,Open,10.5,71.3,5,2,Yes,No,2,Yes
+MRD-1050,2026-09-22,APAC,Billing,Phone,High,Pending Customer,4.8,49.5,1,3,Yes,No,4,Yes
+MRD-1051,2026-09-23,LATAM,Technical Support,Live Chat,Critical,Escalated,3.4,25.3,2,0,Yes,Yes,4,No
+MRD-1052,2026-09-24,North America,Account Access,Email,Low,Resolved,6.7,42.4,3,1,Yes,Yes,3,No
+MRD-1053,2026-10-25,EMEA,Order Status,Web Portal,Medium,Open,8.4,64.1,4,2,Yes,No,2,Yes
+MRD-1054,2026-10-26,APAC,Escalations,Phone,High,Pending Customer,11.4,81.3,5,3,No,No,1,Yes
+MRD-1055,2026-10-27,LATAM,Billing,Live Chat,Critical,Escalated,2.6,11.7,1,0,Yes,Yes,5,No
+MRD-1056,2026-10-28,North America,Technical Support,Email,Low,Resolved,4.5,33.5,2,1,Yes,Yes,4,No
+MRD-1057,2026-11-01,EMEA,Account Access,Web Portal,Medium,Open,6.4,53.4,3,2,No,No,2,No
+MRD-1058,2026-11-02,APAC,Order Status,Phone,High,Pending Customer,9.1,68.6,4,3,Yes,No,2,Yes
+MRD-1059,2026-11-03,LATAM,Escalations,Live Chat,Critical,Escalated,7.5,42.0,5,0,Yes,Yes,3,Yes
+MRD-1060,2026-11-04,North America,Billing,Email,Low,Resolved,3.6,30.4,1,1,No,No,4,No
+MRD-1061,2026-09-05,EMEA,Technical Support,Web Portal,Medium,Open,5.0,45.9,2,2,Yes,No,4,No
+MRD-1062,2026-09-06,APAC,Account Access,Phone,High,Pending Customer,7.5,62.2,3,3,Yes,No,3,Yes
+MRD-1063,2026-09-07,LATAM,Order Status,Live Chat,Critical,Escalated,7.2,44.8,4,0,No,No,2,Yes
+MRD-1064,2026-09-08,North America,Escalations,Email,Low,Resolved,9.3,59.2,5,1,Yes,Yes,2,Yes
+MRD-1065,2026-10-09,EMEA,Billing,Web Portal,Medium,Open,3.7,33.3,1,2,Yes,No,4,No
+MRD-1066,2026-10-10,APAC,Technical Support,Phone,High,Pending Customer,6.6,56.3,2,3,Yes,No,3,Yes
+MRD-1067,2026-10-11,LATAM,Account Access,Live Chat,Critical,Escalated,6.1,32.5,3,0,Yes,Yes,4,No
+MRD-1068,2026-10-12,North America,Order Status,Email,Low,Resolved,8.0,46.3,4,1,Yes,Yes,3,Yes
+MRD-1069,2026-11-13,EMEA,Escalations,Web Portal,Medium,Open,9.4,67.8,5,2,No,No,1,Yes
+MRD-1070,2026-11-14,APAC,Billing,Phone,High,Pending Customer,5.7,50.0,1,3,Yes,No,4,Yes
+MRD-1071,2026-11-15,LATAM,Technical Support,Live Chat,Critical,Escalated,4.1,19.9,2,0,Yes,Yes,4,No
+MRD-1072,2026-11-16,North America,Account Access,Email,Low,Resolved,6.5,46.4,3,1,No,No,3,No
+MRD-1073,2026-09-17,EMEA,Order Status,Web Portal,Medium,Open,8.9,64.1,4,2,Yes,No,2,Yes
+MRD-1074,2026-09-18,APAC,Escalations,Phone,High,Pending Customer,10.4,76.0,5,3,Yes,No,2,Yes
+MRD-1075,2026-09-19,LATAM,Billing,Live Chat,Critical,Escalated,3.1,16.8,1,0,Yes,Yes,5,No
+MRD-1076,2026-09-20,North America,Technical Support,Email,Low,Resolved,4.4,28.5,2,1,Yes,Yes,4,No
+MRD-1077,2026-10-21,EMEA,Account Access,Web Portal,Medium,Open,6.5,54.9,3,2,Yes,No,3,No
+MRD-1078,2026-10-22,APAC,Order Status,Phone,High,Pending Customer,8.6,67.1,4,3,No,No,1,Yes
+MRD-1079,2026-10-23,LATAM,Escalations,Live Chat,Critical,Escalated,8.0,50.2,5,0,Yes,Yes,3,Yes
+MRD-1080,2026-10-24,North America,Billing,Email,Low,Resolved,2.7,25.3,1,1,Yes,Yes,4,No
+MRD-1081,2026-11-25,EMEA,Technical Support,Web Portal,Medium,Open,5.4,41.4,2,2,Yes,No,4,No
+MRD-1082,2026-11-26,APAC,Account Access,Phone,High,Pending Customer,7.6,57.3,3,3,Yes,No,3,Yes
+MRD-1083,2026-11-27,LATAM,Order Status,Live Chat,Critical,Escalated,7.5,41.2,4,0,Yes,Yes,3,Yes
+MRD-1084,2026-11-28,North America,Escalations,Email,Low,Resolved,9.5,54.5,5,1,No,No,2,Yes
+MRD-1085,2026-09-01,EMEA,Billing,Web Portal,Medium,Open,4.3,35.1,1,2,Yes,No,4,No
+MRD-1086,2026-09-02,APAC,Technical Support,Phone,High,Pending Customer,6.2,54.2,2,3,Yes,No,3,Yes
+MRD-1087,2026-09-03,LATAM,Account Access,Live Chat,Critical,Escalated,5.7,27.9,3,0,No,No,3,No
+MRD-1088,2026-09-04,North America,Order Status,Email,Low,Resolved,7.5,46.5,4,1,Yes,Yes,3,Yes
+MRD-1089,2026-10-05,EMEA,Escalations,Web Portal,Medium,Open,10.5,63.5,5,2,Yes,No,2,Yes
+MRD-1090,2026-10-06,APAC,Billing,Phone,High,Pending Customer,5.1,49.0,1,3,Yes,No,4,Yes

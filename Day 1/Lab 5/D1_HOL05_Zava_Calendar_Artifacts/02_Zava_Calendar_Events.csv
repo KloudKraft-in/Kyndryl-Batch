@@ -1,0 +1,9 @@
+Event_ID,Title,Store_Scope,Start_Time,End_Time,Owner_Role,Has_Agenda,Conflict_With
+EVT-101,Pune POS Cutover Sync,Pune,2026-12-28 10:00,2026-12-28 11:00,Tech Lead,Yes,EVT-102
+EVT-102,Pune Inventory Freeze Review,Pune,2026-12-28 10:30,2026-12-28 11:30,Store Ops Lead,No,EVT-101
+EVT-103,Mumbai SSO Readiness Check,Mumbai,2026-12-28 18:30,2026-12-28 19:30,IT Security Lead,Yes,None
+EVT-104,Bengaluru Store Staff Briefing,Bengaluru,2026-12-29 09:00,2026-12-29 10:00,Training Lead,Yes,None
+EVT-105,Hyderabad Manifest Sign-Off,Hyderabad,2026-12-29 14:00,2026-12-29 15:00,Program Manager,Yes,EVT-106
+EVT-106,Hyderabad Kiosk Firmware Test,Hyderabad,2026-12-29 14:15,2026-12-29 15:15,Tech Lead,No,EVT-105
+EVT-107,Chennai Go-Live Go/No-Go,Chennai,2026-12-30 08:00,2026-12-30 09:00,Program Manager,Yes,None
+EVT-108,All-Store Weekly Standup,All Stores,2026-12-30 11:00,2026-12-30 12:00,Program Manager,Yes,None
