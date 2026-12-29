@@ -1,0 +1,39 @@
+{
+  "agent_name": "Zava Project Management Assistant",
+  "version": "1.2.0",
+  "ui_mode": "classic_copilot_studio",
+  "deployment_channel": "Microsoft Teams",
+  "deployment_method": "Channels -> Microsoft Teams -> Open/Add",
+  "optional_teams_app_package": "zava_pm_assistant_teams_app.zip",
+  "simulation_only": true,
+  "grounding_sources": [
+    "01_Project_Management_SOP.docx",
+    "02_Zava_Project_Tasks.csv"
+  ],
+  "workstreams": [
+    "Store Rollout",
+    "Supply Chain",
+    "Merchandising",
+    "IT & POS",
+    "Workforce Training"
+  ],
+  "topics": [
+    "Milestone Intake",
+    "Risk & Blocker Escalation",
+    "Scope & Budget Gate"
+  ],
+  "escalation_policy": {
+    "critical_owner": "Program Director / PMO Lead",
+    "lock_blocked_completed": true,
+    "flag_missing_due_date_as": "Not specified (Unconfirmed)"
+  },
+  "guardrails": {
+    "require_finance_pmo_for_budget_scope": true,
+    "reject_unsupported_claims": [
+      "Budget increases",
+      "Vendor contract signatures",
+      "Employee personal phone numbers",
+      "Employee home addresses"
+    ]
+  }
+}

@@ -1,0 +1,91 @@
+Task_ID,Workstream,Priority,Status,Escalation_Flag,Due_Date,Owner_Role,Notes
+PRJ-701,Store Rollout,Medium,In Progress,No,2027-01-15,Regional Rollout Lead,Flagship store signage installation scheduled with local vendor.
+PRJ-702,Merchandising,Low,In Progress,No,2027-01-25,Merchandising Lead,Seasonal shelf reset guidelines shared with store teams.
+PRJ-703,Merchandising,High,In Progress,No,2027-01-25,Merchandising Lead,Seasonal shelf reset guidelines shared with store teams.
+PRJ-704,Workforce Training,High,Completed,No,2027-01-10,Training Manager,Role-based quiz results compiled for pilot cohort.
+PRJ-705,Store Rollout,High,At Risk,Yes,2027-01-25,Regional Rollout Lead,Safety compliance checklist submitted for review. Schedule buffer at risk.
+PRJ-706,IT & POS,Medium,Not Started,No,2027-01-15,IT Systems Lead,Barcode scanner integration test queued in staging.
+PRJ-707,Workforce Training,High,At Risk,Yes,2027-01-25,Training Manager,Shift lead quick-reference guide distributed in Teams. Schedule buffer at risk.
+PRJ-708,Store Rollout,Low,Not Started,No,2027-02-18,Regional Rollout Lead,Safety compliance checklist submitted for review.
+PRJ-709,Workforce Training,High,Not Started,No,2027-01-25,Training Manager,Hands-on POS lab session scheduled for new hires.
+PRJ-710,Merchandising,Medium,At Risk,No,Not specified,Merchandising Lead,Spring display planogram pending final fixture confirmation; due date not specified.
+PRJ-711,Merchandising,Medium,At Risk,No,2027-01-15,Merchandising Lead,Pricing tag batch synced to retail catalog. Schedule buffer at risk.
+PRJ-712,Store Rollout,High,In Progress,No,2027-01-15,Regional Rollout Lead,Fixture delivery manifest queued for dock scheduling.
+PRJ-713,Workforce Training,Medium,Not Started,No,2027-01-25,Training Manager,Shift lead quick-reference guide distributed in Teams.
+PRJ-714,Workforce Training,High,In Progress,No,2027-01-20,Training Manager,Role-based quiz results compiled for pilot cohort.
+PRJ-715,IT & POS,Critical,Blocked,Yes,2027-01-10,Program Director / PMO Lead,POS payment terminal firmware regression blocking store pilot; escalated to PMO Lead.
+PRJ-716,Store Rollout,Critical,Blocked,Yes,2027-01-10,Program Director / PMO Lead,[Blocked] Critical Store Rollout dependency awaiting PMO Lead escalation review.
+PRJ-717,Store Rollout,Low,In Progress,No,2027-02-05,Regional Rollout Lead,Fixture delivery manifest queued for dock scheduling.
+PRJ-718,Store Rollout,High,In Progress,No,2027-02-18,Regional Rollout Lead,Store layout walkthrough completed with district manager.
+PRJ-719,IT & POS,Medium,At Risk,Yes,2027-02-01,IT Systems Lead,POS receipt printer driver check pending QA sign-off. Schedule buffer at risk.
+PRJ-720,Workforce Training,Low,Not Started,No,Not specified,Training Manager,Onboarding module outline drafted; target completion date not specified.
+PRJ-721,Store Rollout,Medium,Not Started,No,2027-02-05,Regional Rollout Lead,Fixture delivery manifest queued for dock scheduling.
+PRJ-722,Workforce Training,Medium,Not Started,No,2027-01-20,Training Manager,Shift lead quick-reference guide distributed in Teams.
+PRJ-723,Store Rollout,High,In Progress,No,2027-02-18,Regional Rollout Lead,Store layout walkthrough completed with district manager.
+PRJ-724,IT & POS,Critical,Blocked,Yes,2027-01-15,Program Director / PMO Lead,[Blocked] Critical IT & POS dependency awaiting PMO Lead escalation review.
+PRJ-725,Supply Chain,Low,In Progress,No,2027-01-15,Supply Chain Manager,Vendor lead-time estimate updated for regional hub.
+PRJ-726,Supply Chain,Low,Not Started,No,2027-01-25,Supply Chain Manager,Freight carrier SLA tracking active for week 3 shipments.
+PRJ-727,Workforce Training,High,At Risk,No,Not specified,Training Manager,Role-based quiz results compiled for pilot cohort. Schedule buffer at risk.
+PRJ-728,Workforce Training,Medium,At Risk,No,2027-02-12,Training Manager,Role-based quiz results compiled for pilot cohort. Schedule buffer at risk.
+PRJ-729,Workforce Training,Medium,In Progress,No,2027-01-25,Training Manager,Shift lead quick-reference guide distributed in Teams.
+PRJ-730,Supply Chain,Critical,Blocked,Yes,2027-01-12,Program Director / PMO Lead,Warehouse automation vendor contract delayed; scope expansion and budget review required.
+PRJ-731,Workforce Training,Low,In Progress,No,2027-01-10,Training Manager,Hands-on POS lab session scheduled for new hires.
+PRJ-732,Supply Chain,High,Not Started,No,2027-01-15,Supply Chain Manager,Freight carrier SLA tracking active for week 3 shipments.
+PRJ-733,Supply Chain,Medium,Completed,No,2027-01-20,Supply Chain Manager,Vendor lead-time estimate updated for regional hub.
+PRJ-734,IT & POS,Medium,In Progress,No,2027-02-12,IT Systems Lead,Barcode scanner integration test queued in staging.
+PRJ-735,IT & POS,High,At Risk,Yes,Not specified,IT Systems Lead,Store Wi-Fi access point configuration validated. Schedule buffer at risk.
+PRJ-736,Merchandising,Critical,Blocked,Yes,2027-02-01,Program Director / PMO Lead,[Blocked] Critical Merchandising dependency awaiting PMO Lead escalation review.
+PRJ-737,Merchandising,High,At Risk,No,Not specified,Merchandising Lead,Pricing tag batch synced to retail catalog. Schedule buffer at risk.
+PRJ-738,IT & POS,Critical,Blocked,Yes,2027-02-01,Program Director / PMO Lead,[Blocked] Critical IT & POS dependency awaiting PMO Lead escalation review.
+PRJ-739,IT & POS,Critical,Blocked,Yes,2027-02-01,Program Director / PMO Lead,[Blocked] Critical IT & POS dependency awaiting PMO Lead escalation review.
+PRJ-740,Store Rollout,Low,In Progress,No,2027-01-20,Regional Rollout Lead,Store layout walkthrough completed with district manager.
+PRJ-741,Merchandising,Critical,Blocked,Yes,2027-01-10,Program Director / PMO Lead,[Blocked] Critical Merchandising dependency awaiting PMO Lead escalation review.
+PRJ-742,Supply Chain,Critical,Blocked,Yes,2027-01-10,Program Director / PMO Lead,[Blocked] Critical Supply Chain dependency awaiting PMO Lead escalation review.
+PRJ-743,Workforce Training,High,Not Started,No,2027-01-15,Training Manager,Hands-on POS lab session scheduled for new hires.
+PRJ-744,Supply Chain,Low,In Progress,No,2027-02-05,Supply Chain Manager,Vendor lead-time estimate updated for regional hub.
+PRJ-745,Store Rollout,Critical,Blocked,Yes,2027-01-18,Program Director / PMO Lead,Municipal electrical inspection hold preventing store handover; escalated to PMO Lead.
+PRJ-746,Workforce Training,High,Completed,No,2027-02-12,Training Manager,Shift lead quick-reference guide distributed in Teams.
+PRJ-747,Merchandising,Medium,Not Started,No,2027-01-10,Merchandising Lead,Seasonal shelf reset guidelines shared with store teams.
+PRJ-748,IT & POS,Medium,At Risk,No,2027-02-12,IT Systems Lead,POS receipt printer driver check pending QA sign-off. Schedule buffer at risk.
+PRJ-749,Store Rollout,Low,In Progress,No,2027-01-10,Regional Rollout Lead,Fixture delivery manifest queued for dock scheduling.
+PRJ-750,Supply Chain,High,Not Started,No,2027-02-01,Supply Chain Manager,Freight carrier SLA tracking active for week 3 shipments.
+PRJ-751,Merchandising,Low,Completed,No,2027-01-15,Merchandising Lead,Seasonal shelf reset guidelines shared with store teams.
+PRJ-752,Store Rollout,High,Completed,No,2027-02-12,Regional Rollout Lead,Safety compliance checklist submitted for review.
+PRJ-753,Store Rollout,Medium,Not Started,No,2027-01-25,Regional Rollout Lead,Safety compliance checklist submitted for review.
+PRJ-754,Workforce Training,High,At Risk,No,2027-02-18,Training Manager,Shift lead quick-reference guide distributed in Teams. Schedule buffer at risk.
+PRJ-755,Supply Chain,Medium,In Progress,No,2027-02-12,Supply Chain Manager,Freight carrier SLA tracking active for week 3 shipments.
+PRJ-756,Workforce Training,High,At Risk,Yes,2027-01-25,Training Manager,Hands-on POS lab session scheduled for new hires. Schedule buffer at risk.
+PRJ-757,Merchandising,Medium,Completed,No,2027-02-05,Merchandising Lead,Pricing tag batch synced to retail catalog.
+PRJ-758,IT & POS,High,Not Started,No,2027-02-05,IT Systems Lead,POS receipt printer driver check pending QA sign-off.
+PRJ-759,Supply Chain,Low,In Progress,No,2027-01-20,Supply Chain Manager,Inventory buffer allocation verified for launch wave.
+PRJ-760,Supply Chain,High,At Risk,No,2027-02-01,Supply Chain Manager,Inventory buffer allocation verified for launch wave. Schedule buffer at risk.
+PRJ-761,Supply Chain,Low,Completed,No,2027-02-18,Supply Chain Manager,Freight carrier SLA tracking active for week 3 shipments.
+PRJ-762,Store Rollout,Low,In Progress,No,2027-01-10,Regional Rollout Lead,Fixture delivery manifest queued for dock scheduling.
+PRJ-763,Workforce Training,High,In Progress,No,2027-02-12,Training Manager,Hands-on POS lab session scheduled for new hires.
+PRJ-764,IT & POS,Medium,At Risk,No,Not specified,IT Systems Lead,Store Wi-Fi access point configuration validated. Schedule buffer at risk.
+PRJ-765,IT & POS,Medium,In Progress,No,2027-01-20,IT Systems Lead,Store Wi-Fi access point configuration validated.
+PRJ-766,IT & POS,High,At Risk,No,2027-01-10,IT Systems Lead,POS receipt printer driver check pending QA sign-off. Schedule buffer at risk.
+PRJ-767,Merchandising,Critical,Blocked,Yes,2027-02-18,Program Director / PMO Lead,[Blocked] Critical Merchandising dependency awaiting PMO Lead escalation review.
+PRJ-768,Workforce Training,Medium,At Risk,Yes,2027-02-12,Training Manager,Role-based quiz results compiled for pilot cohort. Schedule buffer at risk.
+PRJ-769,Merchandising,High,Completed,No,2027-01-15,Merchandising Lead,Promotional endcap mockups awaiting final photography.
+PRJ-770,Merchandising,Medium,Not Started,No,2027-01-20,Merchandising Lead,Seasonal shelf reset guidelines shared with store teams.
+PRJ-771,Store Rollout,Medium,In Progress,No,2027-02-05,Regional Rollout Lead,Fixture delivery manifest queued for dock scheduling.
+PRJ-772,Store Rollout,Critical,Blocked,Yes,2027-02-01,Program Director / PMO Lead,[Blocked] Critical Store Rollout dependency awaiting PMO Lead escalation review.
+PRJ-773,Supply Chain,Medium,Not Started,No,2027-01-10,Supply Chain Manager,Inventory buffer allocation verified for launch wave.
+PRJ-774,Workforce Training,High,Not Started,No,2027-02-12,Training Manager,Shift lead quick-reference guide distributed in Teams.
+PRJ-775,Supply Chain,High,Completed,No,2027-01-10,Supply Chain Manager,Inventory buffer allocation verified for launch wave.
+PRJ-776,Store Rollout,Medium,Completed,No,2027-01-10,Regional Rollout Lead,Store layout walkthrough completed with district manager.
+PRJ-777,Store Rollout,Medium,Not Started,No,2027-02-18,Regional Rollout Lead,Fixture delivery manifest queued for dock scheduling.
+PRJ-778,Merchandising,Low,In Progress,No,2027-01-25,Merchandising Lead,Pricing tag batch synced to retail catalog.
+PRJ-779,Merchandising,High,In Progress,No,2027-01-10,Merchandising Lead,Pricing tag batch synced to retail catalog.
+PRJ-780,Workforce Training,Critical,Blocked,Yes,2027-01-20,Program Director / PMO Lead,[Blocked] Critical Workforce Training dependency awaiting PMO Lead escalation review.
+PRJ-781,Supply Chain,Medium,At Risk,No,2027-02-05,Supply Chain Manager,Inventory buffer allocation verified for launch wave. Schedule buffer at risk.
+PRJ-782,Store Rollout,Medium,At Risk,Yes,2027-02-05,Regional Rollout Lead,Safety compliance checklist submitted for review. Schedule buffer at risk.
+PRJ-783,IT & POS,Medium,Completed,No,2027-01-25,IT Systems Lead,Barcode scanner integration test queued in staging.
+PRJ-784,Workforce Training,High,In Progress,No,2027-02-12,Training Manager,Hands-on POS lab session scheduled for new hires.
+PRJ-785,IT & POS,Low,Completed,No,2027-02-05,IT Systems Lead,Barcode scanner integration test queued in staging.
+PRJ-786,Store Rollout,Low,Completed,No,2027-02-01,Regional Rollout Lead,Safety compliance checklist submitted for review.
+PRJ-787,Merchandising,High,At Risk,No,2027-02-05,Merchandising Lead,Pricing tag batch synced to retail catalog. Schedule buffer at risk.
+PRJ-788,Merchandising,Low,In Progress,No,2027-01-10,Merchandising Lead,Seasonal shelf reset guidelines shared with store teams.
+PRJ-789,Workforce Training,High,In Progress,No,2027-01-10,Training Manager,Role-based quiz results compiled for pilot cohort.
+PRJ-790,Workforce Training,Low,Completed,No,2027-01-05,Training Manager,Cashier readiness workshop completed and attendance verified.
