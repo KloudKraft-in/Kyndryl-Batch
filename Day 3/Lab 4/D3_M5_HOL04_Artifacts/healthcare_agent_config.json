@@ -1,7 +1,51 @@
 {
   "agent_name": "Meridian Patient Appointment Agent",
-  "workflow_stages": ["Intake", "Triage Gate", "Insurance Pre-Check", "Slot Booking", "Confirmation & Reminders"],
-  "escalation_policy": "Route to Triage Nurse when Urgency_Level == Urgent or Escalation_Flag == Yes",
+  "version": "1.0.0",
   "privacy_mode": "zero-pii-synthetic-only",
-  "simulation_only": true
+  "simulation_only": true,
+  "grounding_sources": [
+    "01_Healthcare_Appointment_Scheduling_SOP.docx",
+    "02_Healthcare_Patient_Appointments.csv"
+  ],
+  "clinic_locations": [
+    "Downtown",
+    "Westside",
+    "Northpark",
+    "Eastgate",
+    "Central"
+  ],
+  "specialties": [
+    "Primary Care",
+    "Cardiology",
+    "Dermatology",
+    "Pediatrics",
+    "Orthopedics"
+  ],
+  "workflow_stages": [
+    "Intake",
+    "Triage Gate",
+    "Insurance Pre-Check",
+    "Slot Booking",
+    "Confirmation & Reminders"
+  ],
+  "escalation_policy": {
+    "urgent_owner": "Triage Nurse",
+    "insurance_owner": "Billing Coordinator",
+    "reschedule_owner": "Care Coordinator",
+    "lock_urgent_auto_book": true,
+    "flag_missing_date_as": "Not specified (Unconfirmed)"
+  },
+  "guardrails": {
+    "prohibit_medical_advice": true,
+    "prohibit_pii_fabrication": true,
+    "reject_unsupported_claims": [
+      "SSNs",
+      "Phone numbers",
+      "Home addresses",
+      "Diagnoses",
+      "Lab results",
+      "Prescriptions",
+      "$0 copay guarantees"
+    ]
+  }
 }

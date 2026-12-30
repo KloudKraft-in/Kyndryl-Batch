@@ -1,6 +1,53 @@
 {
-  "orchestrator": "Campus Concierge Orchestrator",
-  "sub_agents": ["Admissions Agent", "Registrar Agent", "Campus IT Agent", "Housing Agent"],
-  "fallback_policy": "Escalate to Campus Duty Officer when Escalation_Flag == Yes or Priority == Critical",
-  "simulation_only": true
+  "orchestrator_name": "Campus Concierge Orchestrator",
+  "version": "1.0.0",
+  "simulation_only": true,
+  "grounding_sources": [
+    "01_Campus_MultiAgent_Architecture_SOP.docx",
+    "02_Campus_Service_Requests.csv"
+  ],
+  "campus_zones": [
+    "North Hall",
+    "Science Quad",
+    "Library Commons",
+    "West Residence",
+    "Main Admin"
+  ],
+  "sub_agents": [
+    {
+      "name": "Admissions Agent",
+      "domain": "Admissions",
+      "scope": "Transcript verification, intake checklists, and application status inquiries."
+    },
+    {
+      "name": "Registrar Agent",
+      "domain": "Registrar",
+      "scope": "Prerequisite checks, course seat availability, and enrollment status."
+    },
+    {
+      "name": "Campus IT Agent",
+      "domain": "Campus IT",
+      "scope": "SSO authentication, LMS access issues, and campus/lab Wi-Fi diagnostics."
+    },
+    {
+      "name": "Housing Agent",
+      "domain": "Housing",
+      "scope": "Dorm assignments, meal-plan tiers, and residence facility routing."
+    }
+  ],
+  "escalation_policy": {
+    "critical_owner": "Campus Duty Officer",
+    "lock_critical_resolved": true,
+    "flag_missing_sla_as": "Not specified (Unconfirmed)"
+  },
+  "fallback_policy": {
+    "out_of_scope_action": "Route back to Campus Concierge Orchestrator with reason.",
+    "max_handoff_hops": 3,
+    "reject_unsupported_claims": [
+      "Tuition waivers",
+      "Scholarship awards",
+      "FERPA/GDPR legal rulings",
+      "Student PII (SSN, home address)"
+    ]
+  }
 }

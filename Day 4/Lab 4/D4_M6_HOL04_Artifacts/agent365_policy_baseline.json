@@ -1,1 +1,6 @@
-{"platform":"Microsoft Agent 365","controls":["DLP","Least-Privilege RBAC","Telemetry Heartbeat","Shadow-Agent Quarantine"],"auto_quarantine_unassigned":true,"simulation_only":true}
+{
+    "platform":"Microsoft Agent 365",
+    "controls":["DLP","Least-Privilege RBAC","Telemetry Heartbeat","Shadow-Agent Quarantine"],
+    "auto_quarantine_unassigned":true,
+    "simulation_only":true
+}
